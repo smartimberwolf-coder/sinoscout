@@ -1,0 +1,273 @@
+# SinoScout™ by Nexus China Biz — Complete 2026 US-China Tariff & 1688 Knowledge Base
+
+Last Verified: 2026-12-19 | FX Default: 1 USD = 6.71 CNY | License: MIT (dataset)
+
+## Legal Tariff Stacking Rules (December 2026)
+- Standard China-origin goods post-July 24, 2026 stack additively on entered customs value:
+  `Total = Column 1 MFN + 2018 Section 301 List (25% Lists 1–3 / 7.5% List 4A / 0% List 4B) + 12.5% Section 301 Forced Labor (9903.05.31, U.S. Note 52 / CSMS 69326983)`.
+- Temporary 10% Section 122 surcharge (Feb 24 – July 24, 2026) expired July 24, 2026.
+- **Exemption 9903.05.86 (U.S. Note 52(b))**: Exempts covered wireless/tech lines including `8517.62.00` (Smart Rings / BLE wearables = **7.5%** total), `8517.13.00` (smartphones), `8471` (computers), `8523.51.00` (flash cards) from the +12.5% forced-labor surcharge.
+- **Exemption 9903.05.90 (U.S. Note 52(f))**: Exempts covered Section 232 Annex I-B steel/aluminum/copper derivatives (`9903.82.09`, +25% full customs value) from double-stacking +12.5% `9903.05.31`. Example: `7323.93.00` = 2.0% + 25.0% = **27.0%**, NOT 39.5%.
+- **De Minimis Section 321**: Suspended globally August 29, 2025.
+- **Formal Entry Fees**: MPF `0.3464%` + Ocean HMF `0.125%` (~0.47% total on sea freight).
+- **Upcoming Deadline**: January 5, 2027 CBP Foreign Importer of Record rule requires DDP foreign IORs to be CTPAT-validated (or use a CTPAT-validated broker).
+
+## 60-SKU Verified December 2026 Tariff Table
+| ID | Product | HTS Code | MFN | Sec 301 | 9903.05.31 | Sec 232 | Total Dec 2026 | EXW (RMB/USD) | Belt | URL |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| SKU-01 | Smart Ring & BLE Fitness Wearable | 8517.62.00 | 0% | 7.5% | 0% (9903.05.86 (Exempt)) | 0% | **7.5%** | ¥85 ($12.67) | Shenzhen Bao'an & Nanshan, Guangdong | https://www.nexuschinabiz.com/1688-smart-watch-fitness-tracker-hts-8517-tariff-guide |
+| SKU-02 | Polarized TR90 Sunglasses & Blue Light Glasses | 9004.10.00 | 2% | 7.5% | 12.5% (9903.05.31) | 0% | **22%** | ¥12.5 ($1.86) | Duqiao | https://www.nexuschinabiz.com/1688-sunglasses-blue-light-glasses-hts-9004-calculator |
+| SKU-03 | Tactical Dog Collar & No-Pull Pet Harness | 4201.00.30 | 2.4% | 7.5% | 12.5% (9903.05.31) | 0% | **22.4%** | ¥22 ($3.28) | Pingyang | https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator |
+| SKU-04 | Travel Backpack, Cosmetic Bag & Packing Cubes | 4202.92.31 | 17.6% | 7.5% | 12.5% (9903.05.31) | 0% | **37.6%** | ¥18 ($2.68) | Quanzhou | https://www.nexuschinabiz.com/1688-travel-backpack-cosmetic-bag-hts-4202-tariff-guide |
+| SKU-05 | 40oz Insulated Stainless Steel Tumbler | 7323.93.00 | 2% | 0% | 0% (9903.05.90 (Sec 232 Carve-Out)) | 25% | **27%** | ¥28 ($4.17) | Yongkang, Zhejiang Drinkware Cluster | https://www.nexuschinabiz.com/1688-stainless-steel-tumbler-hts-7323-sourcing |
+| SKU-06 | Seamless Gym Sets & Yoga Leggings | 6104.63.20 | 28.2% | 7.5% | 12.5% (9903.05.31) | 0% | **48.2%** | ¥27 ($4.02) | Yiwu / Jinhua & Quanzhou Santoni Knitting Belt | https://www.nexuschinabiz.com/1688-yoga-activewear-leggings-hts-6104-sourcing-guide |
+| SKU-07 | Platinum Silicone Kitchenware & Drying Mats | 3924.10.40 | 3.4% | 7.5% | 12.5% (9903.05.31) | 0% | **23.4%** | ¥11.5 ($1.71) | Yangjiang & Dongguan Silicone Cluster | https://www.nexuschinabiz.com/1688-silicone-kitchenware-hts-3924-tariff-guide |
+| SKU-08 | Baby Silicone Suction Feeding Set (CPC) | 3924.10.40 | 3.4% | 7.5% | 12.5% (9903.05.31) | 0% | **23.4%** | ¥19.5 ($2.91) | Dongguan & Shenzhen Maternal/Infant Silicone Belt | https://www.nexuschinabiz.com/1688-baby-silicone-feeding-set-hts-3924-sourcing |
+| SKU-09 | Portable USB-C Electric Espresso Maker | 8516.71.00 | 3.7% | 7.5% | 12.5% (9903.05.31) | 0% | **23.7%** | ¥88 ($13.11) | Shunde, Foshan Small Appliance Capital | https://www.nexuschinabiz.com/1688-portable-espresso-coffee-maker-hts-8516-sourcing |
+| SKU-10 | Ceramic Coffee Mug & Matcha Bowl Set | 6912.00.44 | 10% | 7.5% | 12.5% (9903.05.31) | 0% | **30%** | ¥17 ($2.53) | Chaozhou | https://www.nexuschinabiz.com/1688-ceramic-coffee-mug-tableware-hts-6912-tariff-guide |
+| SKU-11 | MagSafe 3-in-1 Charger & Qi2 Wireless Stand | 8504.40.85 | 0% | 25% | 12.5% (9903.05.31) | 0% | **37.5%** | ¥32 ($4.77) | Shenzhen Bao'an & Dongguan 3C Magnetic Cluster | https://www.nexuschinabiz.com/1688-magsafe-phone-case-charger-hts-8504-sourcing |
+| SKU-12 | Pet Grooming Vacuum & Electric Scrubber | 8509.80.50 | 3.9% | 25% | 12.5% (9903.05.31) | 0% | **41.4%** | ¥145 ($21.61) | Suzhou & Cixi Vacuum Appliance Cluster | https://www.nexuschinabiz.com/1688-pet-grooming-vacuum-appliance-hts-8509-calculator |
+| SKU-13 | Acrylic Desk & Magnetic Makeup Organizer | 3926.10.00 | 3.9% | 7.5% | 12.5% (9903.05.31) | 0% | **23.9%** | ¥24 ($3.58) | Ningbo & Yiwu Injection Molding Belt | https://www.nexuschinabiz.com/1688-acrylic-desk-organizer-hts-3926-sourcing |
+| SKU-14 | Moso Bamboo Drawer Organizer & Wrap Dispenser | 4420.90.80 | 3.2% | 7.5% | 12.5% (9903.05.31) | 0% | **23.2%** | ¥31 ($4.62) | Anji | https://www.nexuschinabiz.com/1688-bamboo-home-storage-organizer-hts-4420-sourcing |
+| SKU-15 | LED Neon Sign & Motion Sensor Closet Light | 9405.42.80 | 2.7% | 7.5% | 12.5% (9903.05.31) | 0% | **22.7%** | ¥38 ($5.66) | Zhongshan Guzhen & Shenzhen LED Belt | https://www.nexuschinabiz.com/1688-led-neon-sign-lighting-hts-9405-tariff-guide |
+| SKU-16 | Open-Ear Bluetooth Audio & OWS Earbuds | 8518.30.20 | 0% | 7.5% | 12.5% (9903.05.31) | 0% | **20%** | ¥36 ($5.37) | Shenzhen & Dongguan Acoustic OEM Belt | https://www.nexuschinabiz.com/1688-bluetooth-earbuds-audio-hts-8518-tariff-calculator |
+| SKU-17 | Wooden Montessori Toys & Busy Boards | 9503.00.00 | 0% | 7.5% | 12.5% (9903.05.31) | 0% | **20%** | ¥26 ($3.87) | Yunhe | https://www.nexuschinabiz.com/1688-wooden-montessori-toys-hts-9503-tariff-calculator |
+| SKU-18 | Weighted Plushies & Custom Stuffed Animals | 9503.00.00 | 0% | 7.5% | 12.5% (9903.05.31) | 0% | **20%** | ¥18.5 ($2.76) | Yangzhou | https://www.nexuschinabiz.com/1688-plush-toys-stuffed-animals-hts-9503-sourcing |
+| SKU-19 | 1200GSM Microfiber Car Drying Towels | 6307.10.20 | 4.1% | 7.5% | 12.5% (9903.05.31) | 0% | **24.1%** | ¥9.8 ($1.46) | Gaoyang | https://www.nexuschinabiz.com/1688-microfiber-cleaning-cloth-towel-hts-6307-calculator |
+| SKU-20 | Rose Quartz Gua Sha & Stainless Cryo Globes | 7116.20.40 | 6.5% | 7.5% | 12.5% (9903.05.31) | 0% | **26.5%** | ¥15 ($2.24) | Donghai | https://www.nexuschinabiz.com/1688-beauty-jade-roller-gua-sha-hts-7116-tariff-guide |
+| SKU-21 | DIY Cluster Lashes & Cosmetic Brush Sets | 9603.30.60 | 0% | 7.5% | 12.5% (9903.05.31) | 0% | **20%** | ¥14 ($2.09) | Pingdu | https://www.nexuschinabiz.com/1688-false-eyelashes-cosmetic-brushes-hts-9603-sourcing |
+| SKU-22 | Pop-Up Automatic Camping Tent | 6306.22.90 | 8.8% | 7.5% | 12.5% (9903.05.31) | 0% | **28.8%** | ¥68 ($10.13) | Xiamen | https://www.nexuschinabiz.com/1688-camping-tent-outdoor-gear-hts-6306-tariff-calculator |
+| SKU-23 | T700 Raw Carbon Pickleball Paddle | 9506.59.80 | 4% | 7.5% | 12.5% (9903.05.31) | 0% | **24%** | ¥78 ($11.62) | Huizhou & Xiamen Carbon Composite Cluster | https://www.nexuschinabiz.com/1688-pickleball-paddle-sports-hts-9506-sourcing-guide |
+| SKU-24 | 4K Car Dashcam & Wireless CarPlay Screen | 8525.89.40 | 0% | 7.5% | 12.5% (9903.05.31) | 0% | **20%** | ¥92 ($13.71) | Shenzhen Bao'an & Longhua Auto Electronics Belt | https://www.nexuschinabiz.com/1688-car-dashcam-auto-accessories-hts-8525-calculator |
+| SKU-25 | PVD 18K Gold Waterproof 316L Jewelry | 7117.19.90 | 11% | 7.5% | 12.5% (9903.05.31) | 0% | **31%** | ¥8.5 ($1.27) | Dongguan Chang'an & Yiwu Jewelry Belt | https://www.nexuschinabiz.com/1688-jewelry-stainless-steel-ring-hts-7117-sourcing |
+| SKU-26 | Custom Magnetic Folding Gift Boxes | 4819.20.00 | 0% | 25% | 12.5% (9903.05.31) | 0% | **37.5%** | ¥4.2 ($0.63) | Shenzhen, Dongguan & Wenzhou Longgang Print Hub | https://www.nexuschinabiz.com/1688-custom-packaging-gift-boxes-hts-4819-calculator |
+| SKU-27 | SK5 Pruning Shears & Garden Hand Tools | 8201.50.00 | 1.8% | 25% | 12.5% (9903.05.31) | 0% | **39.3%** | ¥19 ($2.83) | Yangjiang | https://www.nexuschinabiz.com/1688-gardening-tools-planter-pots-hts-8201-sourcing-guide |
+| SKU-28 | Electric Burr Coffee Grinder (USB-C Ceramic) | 8509.40.00 | 4.2% | 0% | 12.5% (9903.05.31) | 0% | **16.7%** | ¥35 ($5.22) | Shunde / Cixi | https://www.nexuschinabiz.com/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage |
+| SKU-29 | Manual Hand Coffee Grinder (Steel/Alum) | 8210.00.00 | 3.7% | 25% | 12.5% (9903.05.31) | 0% | **41.2%** | ¥38 ($5.66) | Yongkang / Yangjiang | https://www.nexuschinabiz.com/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage |
+| SKU-30 | CNC Anodized Aluminum Laptop Stand | 8302.50.00.00 | 0% | 0% | 0% (9903.05.90 (Exempt)) | 25% | **25%** | ¥26 ($3.87) | Dongguan / Shenzhen | https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption |
+| SKU-31 | 304 Stainless Stovetop Gooseneck Kettle | 7323.93.00.15 | 2% | 0% | 0% (9903.05.90 (Exempt)) | 25% | **27%** | ¥34 ($5.07) | Yongkang / Chaozhou | https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption |
+| SKU-32 | 470ml Borosilicate Glass Oil Sprayer (2-Pk) | 7013.49.20.90 | 22.5% | 7.5% | 12.5% (9903.05.31) | 0% | **42.5%** | ¥19 ($2.83) | Xuzhou / Cangzhou | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-33 | Magnetic Fridge Spice Rack (4-Piece Steel) | 7323.99.90.80 | 3.4% | 25% | 0% (9903.05.90 (Exempt)) | 25% | **53.4%** | ¥22 ($3.28) | Jiangmen / Foshan | https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption |
+| SKU-34 | 3D Memory Foam Sleep Eye Mask (2-Pk) | 6307.90.98.91 | 7% | 7.5% | 12.5% (9903.05.31) | 0% | **27%** | ¥11 ($1.64) | Yiwu / Nantong | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-35 | Dehua Ceramic Matcha Bowl Set (4-Pc) | 6912.00.48.10 | 9.8% | 0% | 12.5% (9903.05.31) | 0% | **22.3%** | ¥24 ($3.58) | Dehua, Fujian | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-36 | Fabric Booty Resistance Bands (3-Pk) | 9506.91.00.30 | 4.6% | 7.5% | 12.5% (9903.05.31) | 0% | **24.6%** | ¥16.5 ($2.46) | Yiwu / Nantong | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-37 | Wireless Smartphone (Unlocked Android/iOS) | 8517.13.00 | 0% | 0% | 0% (9903.05.86 (Exempt)) | 0% | **0%** | ¥650 ($96.87) | Shenzhen | https://www.nexuschinabiz.com/hts-9903-05-31-china-tariff-calculator |
+| SKU-38 | Laptop / Mini PC Computer | 8471.30.01 | 0% | 0% | 0% (9903.05.86 (Exempt)) | 0% | **0%** | ¥1450 ($216.1) | Shenzhen / Suzhou | https://www.nexuschinabiz.com/hts-9903-05-31-china-tariff-calculator |
+| SKU-39 | MicroSD / USB Flash Memory Card | 8523.51.00 | 0% | 0% | 0% (9903.05.86 (Exempt)) | 0% | **0%** | ¥18 ($2.68) | Shenzhen | https://www.nexuschinabiz.com/hts-9903-05-31-china-tariff-calculator |
+| SKU-40 | Instant-Read Digital Meat Thermometer | 9025.19.80 | 0% | 25% | 12.5% (9903.05.31) | 0% | **37.5%** | ¥21 ($3.13) | Shenzhen / Dongguan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-41 | MagSafe Magnetic Car Vent Phone Mount | 8302.30.30 | 2% | 25% | 12.5% (9903.05.31) | 0% | **39.5%** | ¥16 ($2.38) | Shenzhen / Dongguan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-42 | USB-C Rechargeable Dual Hand Warmer | 8516.79.00 | 2.7% | 7.5% | 12.5% (9903.05.31) | 0% | **22.7%** | ¥29 ($4.32) | Shenzhen / Ningbo | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-43 | LED Hollywood Vanity Makeup Mirror | 7009.92.10 | 7.8% | 25% | 12.5% (9903.05.31) | 0% | **45.3%** | ¥42 ($6.26) | Taizhou / Zhongshan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-44 | Self-Cleaning Pet Slicker Grooming Brush | 9603.90.80 | 2.8% | 7.5% | 12.5% (9903.05.31) | 0% | **22.8%** | ¥8.8 ($1.31) | Yiwu / Pingyang | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-45 | Silicone Dish Drying Roll-Up Rack | 3924.10.40 | 3.4% | 7.5% | 12.5% (9903.05.31) | 0% | **23.4%** | ¥13.5 ($2.01) | Yangjiang / Dongguan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-46 | Electric Spin Scrubber (Cordless Bath) | 8509.80.50 | 3.9% | 25% | 12.5% (9903.05.31) | 0% | **41.4%** | ¥48 ($7.15) | Cixi / Ningbo | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-47 | Passive MagSafe TPU/PC Phone Case | 3926.90.99 | 5.3% | 7.5% | 12.5% (9903.05.31) | 0% | **25.3%** | ¥6.2 ($0.92) | Dongguan / Shenzhen | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-48 | Vacuum Insulated Stainless Flask (≤1L) | 9617.00.10 | 7.2% | 7.5% | 12.5% (9903.05.31) | 0% | **27.2%** | ¥26 ($3.87) | Yongkang, Zhejiang | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-49 | Clear Blue Light Blocking Glasses | 9004.90.00 | 2.5% | 7.5% | 12.5% (9903.05.31) | 0% | **22.5%** | ¥9 ($1.34) | Duqiao / Wenzhou | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-50 | High-Support Seamless Sports Bra | 6212.10.90 | 16.9% | 7.5% | 12.5% (9903.05.31) | 0% | **36.9%** | ¥18 ($2.68) | Yiwu / Shantou | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-51 | Cotton-Rich (>50%) Lounge Leggings | 6104.62.20 | 14.9% | 7.5% | 12.5% (9903.05.31) | 0% | **34.9%** | ¥29 ($4.32) | Quanzhou / Zhongshan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-52 | Vacuum Storage Compression Bags (6-Pk) | 3923.29.00 | 3% | 7.5% | 12.5% (9903.05.31) | 0% | **23%** | ¥11 ($1.64) | Yiwu / Taizhou | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-53 | Portable Single Bluetooth Speaker | 8518.21.00 | 0% | 7.5% | 12.5% (9903.05.31) | 0% | **20%** | ¥39 ($5.81) | Shenzhen / Dongguan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-54 | Standalone Upright Vacuum Cleaner (≤1500W) | 8508.11.00 | 0% | 0% | 12.5% (9903.05.31) | 0% | **12.5%** | ¥180 ($26.83) | Suzhou / Ningbo | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-55 | Molded PU/PVC Toiletry Bag | 4202.92.45 | 20% | 25% | 12.5% (9903.05.31) | 0% | **57.5%** | ¥15 ($2.24) | Baigou / Shiling | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-56 | Aluminum Illuminated Commercial Sign | 9405.61.60 | 5.3% | 25% | 12.5% (9903.05.31) | 0% | **42.8%** | ¥120 ($17.88) | Zhongshan Guzhen | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-57 | Stainless Steel Cutting Board (304) | 7323.93.00 | 2% | 0% | 0% (9903.05.90 (Exempt)) | 25% | **27%** | ¥23 ($3.43) | Yangjiang / Yongkang | https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption |
+| SKU-58 | Aluminum Folding Ultralight Camp Table | 9403.20.00 | 0% | 25% | 0% (9903.05.90 (Exempt)) | 25% | **50%** | ¥44 ($6.56) | Yongkang / Jinhua | https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption |
+| SKU-59 | Silicone Heat-Proof Air Fryer Basket (2-Pk) | 3924.10.40 | 3.4% | 7.5% | 12.5% (9903.05.31) | 0% | **23.4%** | ¥9.5 ($1.42) | Yangjiang / Dongguan | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+| SKU-60 | Cotton Canvas Tote Bag (12oz Unbleached) | 4202.92.15 | 6.3% | 25% | 12.5% (9903.05.31) | 0% | **43.8%** | ¥7.8 ($1.16) | Wenzhou Longgang / Yiwu | https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table |
+
+## 1688 Direct Factory Verification Formula (0–100 Pts)
+1. **Store Badge Tier (30 pts)**: Super Factory (超级工厂) = 30, Bull Head (牛头实力商家) = 24, Basic Chengxintong = 10.
+2. **Business License Scope / 经营范围 (25 pts)**: Must contain `生产` (Production), `制造` (Manufacturing), or `加工` (Processing). `批发/贸易/电子商务` only = trading middleman (6 pts).
+3. **30-Day Repurchase Rate / 回头率 (15 pts)**: ≥28% = 15, 15–27% = 10, <15% = 2.
+4. **Industrial Belt Match (15 pts)**: Exact Chinese manufacturing cluster (e.g. Yongkang drinkware, Pingdu lashes, Duqiao sunglasses, Shunde appliances, Pingyang pet gear, Yunhe wooden toys).
+5. **SKU Catalog Focus (10 pts)**: 1–2 core mold lines vs 500+ random gadgets.
+6. **Verified Plant Area (11 pts)**: >2,000 m² audited workshop (capped at 100 pts total).
+
+## Detailed Per-Category Guides
+### Smart Ring & BLE Fitness Wearable (8517.62.00 — 7.5% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-smart-watch-fitness-tracker-hts-8517-tariff-guide
+Summary: In December 2026, Bluetooth smart rings and BLE health wearables imported from China into the United States classify under HTS 8517.62.00 and pay a 7.5% combined duty: 0.0% Column 1 MFN base plus 7.5% Section 301 List 4A (9903.88.15). Heading 8517.62.00 qualifies for the U.S. Note 52(b) exemption (9903.05.86) from the 12.5% July 24, 2026 forced-labor tariff (9903.05.31)—saving 23.5 percentage points versus imitation jewelry code 7117.19.90 (31.0%).
+Arbitrage: 23.5% Duty Gap: BLE Biometric Telemetry (8517.62) vs. Jewelry (7117.19) — Brokers occasionally mis-declare metallic smart rings as stainless fashion rings under 7117.19.90 when the commercial invoice lacks BLE radio specs. That mistake raises duty from 7.5% to 31.0% (11.0% MFN + 7.5% List 4A + 12.5% 9903.05.31). Even a basic pedometer without data transmission can land in 9031 or 9102. Always print the Bluetooth 5.x chipset, PPG sensor model, and mobile app sync function directly on the invoice description so CBP sustains 8517.62.00 plus 9903.05.86.
+1688 Belt: Shenzhen Bao'an & Nanshan, Guangdong (深圳智能穿戴与智能戒指方案产业带) | Keyword: `智能健康戒指 心率睡眠监测手表 私模源头工厂`
+
+### Polarized TR90 Sunglasses & Blue Light Glasses (9004.10.00 — 22% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-sunglasses-blue-light-glasses-hts-9004-calculator
+Summary: As of December 2026, sunglasses imported from China into the US classify under HTS 9004.10.00 and pay 22.0% combined duty: 2.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% Section 301 forced-labor surcharge (9903.05.31, effective July 24, 2026). Legacy calculators still quoting 9.5% understate landed duty by 12.5 percentage points per unit.
+Arbitrage: Sunglasses (9004.10 = 22.0%) vs. Non-Tinted Blue Light Frames (9004.90 = 22.5%) — Tinted sun lenses and clear blue-light blocking glasses sit only 0.5% apart in 2026 US duty (22.0% vs. 22.5%), yet mislabeling protective safety goggles or reading glasses triggers different FDA device classes. Watch out for rigid metal hinges or cases shipped separately: a PU clamshell case packed independently clears under HTS 4202.32/4202.92 at 37.6%+ instead of traveling with the eyewear under General Rule of Interpretation 5(a).
+1688 Belt: Duqiao (Linhai, Zhejiang) & Wenzhou Ouhai Eyewear Belt (浙江临海杜桥/温州瓯海眼镜产业带) | Keyword: `TR90偏光太阳镜 防蓝光平光镜 跨境专供 杜桥源头工厂`
+
+### Tactical Dog Collar & No-Pull Pet Harness (4201.00.30 — 22.4% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-pet-products-dog-collar-hts-4201-tariff-calculator
+Summary: In December 2026, dog collars, leashes, and no-pull pet harnesses imported from China classify under US HTS 4201.00.30 (cotton/nylon/leather animal harness gear) and carry a 22.4% combined tariff: 2.4% MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31, effective July 24, 2026). Legacy 9.9% calculators omit the entire July 2026 layer.
+Arbitrage: Never Misclassify Dog Harnesses as Apparel (6114/6211) or Bags (4202) — Saddlery heading 4201.00.30 (22.4% total duty) covers collars, harnesses, and leashes of ANY material—nylon webbing, neoprene, PU, or leather. Yet sellers adding small poop-bag pouches or fleece sweater wraps sometimes receive 4202.92 (37.6%) or synthetic apparel quotes (35%+). Keep the primary SKU billed as animal restraint harness/collar and verify D-ring pull rating separately from textile accessories.
+1688 Belt: Pingyang (Wenzhou, Zhejiang) & Yiwu Pet Gear Belt (浙江平阳/义乌宠物牵引带与项圈产业带) | Keyword: `战术狗项圈 防爆冲宠物胸背带 平阳源头工厂`
+
+### Travel Backpack, Cosmetic Bag & Packing Cubes (4202.92.31 — 37.6% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-travel-backpack-cosmetic-bag-hts-4202-tariff-guide
+Summary: In December 2026, nylon or polyester travel backpacks and man-made textile cosmetic bags imported from China classify under HTS 4202.92.31 and face a 37.6% combined US tariff: 17.6% MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Check exact outer-surface fabric composition, because cotton canvas or PVC sheeting shifts List 3 exposure up to 55.1%.
+Arbitrage: Outer-Surface Material Shifts Duty Between 37.6% and 55.1% — CBP classifies bags strictly by the material covering the OUTER surface. A polyester compression cube under 4202.92.31 clears at 37.6% total duty. Swap the outer shell to molded PU/PVC sheeting (4202.92.45) and it can jump to 20.0% MFN + 25.0% List 3 + 12.5% 9903.05.31 = 57.5%! Document exact GSM denier fabric (e.g., 420D ripstop nylon vs. PU-coated leatherette) on supplier tech packs and commercial invoices before booking ocean freight.
+1688 Belt: Quanzhou (Fujian), Baigou (Hebei) & Huadu Shiling (泉州/河北白沟/广州狮岭箱包产业带) | Keyword: `旅行压缩收纳袋 大容量洗漱化妆包 源头工厂`
+
+### 40oz Insulated Stainless Steel Tumbler (7323.93.00 — 27% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-stainless-steel-tumbler-hts-7323-sourcing
+Summary: In December 2026, stainless steel kitchenware and non-vacuum tumblers under HTS 7323.93.00 from China pay 27.0% total US duty: 2.0% Column 1 MFN plus 25.0% Section 232 steel derivative tariff (9903.82.09, full customs value). Crucially, U.S. Note 52(f) heading 9903.05.90 exempts Section 232-covered goods from the additional 12.5% 9903.05.31 duty—preventing illegal 39.5% double-stacking.
+Arbitrage: 7323.93.00 (Sec 232 = 27.0%) vs. Vacuum Flask 9617.00.10 (27.2% w/ 9903.05.31) — Double-wall vacuum-insulated 40oz bottles with lids are frequently classified under HTS 9617.00.10 (vacuum flasks ≤ 1L), which pays 7.2% MFN + 7.5% List 4A + 12.5% 9903.05.31 = 27.2% (NOT Sec 232). Single-wall or open-mouth stainless tumblers in 7323.93.00 pay 2.0% MFN + 25.0% Sec 232 (9903.82.09) + 0.0% (9903.05.90 exempt) = 27.0%. Notice the rates are nearly identical—yet steel country-of-origin mill certs matter strictly for 7323.93!
+1688 Belt: Yongkang, Zhejiang Drinkware Cluster (浙江永康不锈钢真空杯壶产业带) | Keyword: `磁吸支架保温杯 40oz车载不锈钢吸管杯 永康源头工厂`
+
+### Seamless Gym Sets & Yoga Leggings (6104.63.20 — 48.2% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-yoga-activewear-leggings-hts-6104-sourcing-guide
+Summary: In December 2026, synthetic nylon/spandex yoga leggings and seamless gym pants imported from China classify under HTS 6104.63.20 and carry a 48.2% combined US tariff: 28.2% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% Section 301 forced-labor surcharge (9903.05.31, effective July 24, 2026). Cotton-rich blends drop to ~36.2% combined duty.
+Arbitrage: Fiber-Blend Engineering: Synthetic (48.2%) vs. Cotton-Dominant (34.9%) — Apparel duty rates pivot on the fiber with the HIGHEST weight percentage (usually >50%). A 78% nylon / 22% spandex legging falls in synthetic 6104.63.20 at 48.2% total duty. Reformulating lounge sets to 60% combed cotton / 35% polyester / 5% elastane shifts classification to HTS 6104.62.20 (14.9% MFN + 7.5% + 12.5% = 34.9%)—a 13.3% duty reduction per unit! Note that sports bras sold together are priced separately on invoices (6212.10).
+1688 Belt: Yiwu / Jinhua & Quanzhou Santoni Knitting Belt (义乌/泉州无缝针织产业带) | Keyword: `无缝瑜伽裤 裸感蜜桃臀健身套装 源头工厂 来样定制`
+
+### Platinum Silicone Kitchenware & Drying Mats (3924.10.40 — 23.4% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-silicone-kitchenware-hts-3924-tariff-guide
+Summary: In December 2026, silicone kitchenware—including air fryer liners, spatulas, ice molds, and dish drying mats—imported from China classifies under HTS 3924.10.40 and carries a 23.4% combined US tariff: 3.4% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% Section 301 forced-labor duty (9903.05.31, effective July 24, 2026).
+Arbitrage: Watch Utensil Sets With Stainless Cores (7323 = 27.0% Sec 232) vs. Pure Silicone (23.4%) — All-silicone drying mats and air fryer baskets clear cleanly at 23.4% under 3924.10.40. Adding heavy stainless-steel tongs, whisks, or metal-handled spatulas inside a kitchen set triggers essential-character review under 7323.93.00 (27.0% incl. Sec 232) or 8215 tableware sets. Keep food-grade silicone mats separate from steel-core utensils when shipping high-volume replenishment SKUs.
+1688 Belt: Yangjiang & Dongguan Silicone Cluster (广东阳江/东莞食品级硅胶餐厨具产业带) | Keyword: `食品级铂金硅胶沥水垫 空气炸锅硅胶烤盘 源头工厂`
+
+### Baby Silicone Suction Feeding Set (CPC) (3924.10.40 — 23.4% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-baby-silicone-feeding-set-hts-3924-sourcing
+Summary: In December 2026, baby silicone suction plates, bibs, and spoon sets imported from China classify under HTS 3924.10.40 and carry a 23.4% combined US tariff (3.4% MFN + 7.5% List 4A + 12.5% 9903.05.31). Beyond duties, US sellers MUST pass CPSC-accepted third-party CPSIA/ASTM F963 testing and issue a Children's Product Certificate (CPC) before Amazon allows live listings.
+Arbitrage: Bundled Wood + Silicone Spoons Stay 3924.10 Unless Sold as Separate Cutlery — A 6-piece feeding box combining a silicone suction plate, bowl, bib, straw cup, and beechwood-handle spoon normally clears as a tabletop set under 3924.10.40 (23.4%). Watch out if packing silicone pacifiers (3926.90.99 / 4014) or teethers classified as toys (9503.00 = 20.0%)—mixing pacifier clips triggers separate CPSC 16 CFR 1511 small-parts and cord-length recalls.
+1688 Belt: Dongguan & Shenzhen Maternal/Infant Silicone Belt (东莞/深圳母婴硅胶制品产业带) | Keyword: `食品级铂金硅胶辅食碗 宝宝吸盘餐盘围兜套装 东莞源头工厂`
+
+### Portable USB-C Electric Espresso Maker (8516.71.00 — 23.7% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-portable-espresso-coffee-maker-hts-8516-sourcing
+Summary: In December 2026, portable USB-C electric espresso makers with built-in water heaters imported from China classify under HTS 8516.71.00 and pay 23.7% combined US duty: 3.7% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31). Cold-water pump-only versions without heaters shift to HTS 8424/8413 or 8509.
+Arbitrage: Heated Espresso Maker (8516.71 = 23.7%) vs. Electric Grinder (8509.40 = 16.7%) — If building a portable coffee bundle, note that an electric burr grinder under 8509.40.00 (List 4B = 0%) pays only 16.7% total China duty, while a heated espresso maker pays 23.7% and a manual hand grinder under 8210.00.00 pays 41.2%! Never ship a manual grinder and espresso maker under a single vague 'coffee kit' invoice line—itemize each SKU accurately.
+1688 Belt: Shunde, Foshan Small Appliance Capital (广东佛山顺德小家电产业带) | Keyword: `便携式意式咖啡机 车载电动源头厂家`
+
+### Ceramic Coffee Mug & Matcha Bowl Set (6912.00.44 — 30% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-ceramic-coffee-mug-tableware-hts-6912-tariff-guide
+Summary: In December 2026, stoneware coffee mugs imported from China classify under HTS 6912.00.44 and pay 30.0% combined US duty: 10.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). By contrast, Dehua porcelain-style matcha sets classified under HTS 6912.00.48.10 (List 4B 0%) pay 22.3% total—a 7.7% rate difference.
+Arbitrage: Stoneware 6912.00.44 (30.0%) vs. 6912.00.48.10 Matcha Sets (22.3%) — US ceramic duty depends heavily on water absorption % (vitreous china/porcelain vs. earthenware/stoneware), piece count, and whether the set is sold for a fixed retail value threshold. Standard mugs under 6912.00.44 pay 10.0% + 7.5% + 12.5% = 30.0%. Matcha bowl sets (chawan + bamboo whisk) verified under 6912.00.48.10 enjoy 0% legacy Sec 301 List 4B and total 22.3% (9.8% MFN + 12.5% 9903.05.31).
+1688 Belt: Chaozhou (Guangdong) & Dehua (Fujian) Ceramic Capital (广东潮州/福建德化陶瓷产业带) | Keyword: `创意手捏陶瓷马克杯 日式抹茶碗套装 潮州源头工厂`
+
+### MagSafe 3-in-1 Charger & Qi2 Wireless Stand (8504.40.85 — 37.5% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-magsafe-phone-case-charger-hts-8504-sourcing
+Summary: In December 2026, MagSafe/Qi2 wireless chargers and GaN USB-C power adapters imported from China classify under HTS 8504.40.85 and face up to 37.5% combined US duty: 0.0% MFN base, 25.0% Section 301 List 3 (9903.88.03), and 12.5% forced-labor duty (9903.05.31). Confirm with your broker whether specific telecom/ADP power supplies qualify for U.S. Note 52(b) relief under 9903.05.86 (25.0%).
+Arbitrage: Separate Phone Cases (3926.90) From Wireless Chargers (8504.40 = 37.5%) — A polycarbonate/TPU MagSafe phone case with passive N52 magnets is NOT an electrical converter—it belongs in Chapter 39 (3926.90.99, 5.3% MFN + 7.5% List 4A + 12.5% 9903.05.31 = 25.3%), saving 12.2% vs. 8504.40.85 (37.5%). Also note that bundled USB-C charging cables shipped separately may trigger April 2026 Section 232 copper derivative review.
+1688 Belt: Shenzhen Bao'an & Dongguan 3C Magnetic Cluster (深圳宝安/东莞3C磁吸产业带) | Keyword: `三合一折叠磁吸无线充 Qi2认证 磁吸手机壳 深圳源头工厂`
+
+### Pet Grooming Vacuum & Electric Scrubber (8509.80.50 — 41.4% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-pet-grooming-vacuum-appliance-hts-8509-calculator
+Summary: In December 2026, motorized pet grooming vacuums and electric spin scrubbers imported from China classify under HTS 8509.80.50 and pay 41.4% combined US duty: 3.9% Column 1 MFN base, 25.0% Section 301 List 3 (9903.88.03), and 12.5% forced-labor duty (9903.05.31). Compare carefully against HTS 8508.11 vacuum cleaners (12.5% total!) if suction is the sole primary function.
+Arbitrage: 28.9% Swing: Vacuum Cleaner (8508.11 = 12.5%?) vs. Multi-Tool 8509.80 (41.4%) — Traditional standalone dry vacuum cleaners ≤1,500W classify under HTS 8508.11.00 (0% MFN + List 4B 0% + 12.5% 9903.05.31 = 12.5% total—verify current CBP ruling!). However, adding powered hair clippers, deshedding blades, and nail grinders shifts multi-tool kits into 8509.80.50 (41.4%). Never guess—seek a CBP Binding Ruling before paying 41.4% on containers of pure vacuum units.
+1688 Belt: Suzhou & Cixi Vacuum Appliance Cluster (苏州/慈溪清洁小家电产业带) | Keyword: `宠物吸毛器理发一体机 电动清洁刷 超级工厂`
+
+### Acrylic Desk & Magnetic Makeup Organizer (3926.10.00 — 23.9% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-acrylic-desk-organizer-hts-3926-sourcing
+Summary: In December 2026, clear acrylic desk organizers, magnetic modular storage boxes, and office supply caddies imported from China classify under HTS 3926.10.00 and pay 23.9% combined US duty: 3.9% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31). Makeup-only bedroom organizers may shift to 3926.90.99 (25.3%).
+Arbitrage: Office Organizer (3926.10 = 23.9%) vs. General Plastic (3926.90.99 = 25.3%) — Desktop supply holders explicitly designed for pens, documents, or stationery qualify under 3926.10.00 (23.9%). General household plastic articles (e.g., bathroom vanity trays) fall in 3926.90.99 (5.3% MFN + 7.5% + 12.5% = 25.3%), while standalone plastic vanity boxes with hinged latches sometimes fall in 3923.10 (23.0%). Keep commercial invoice wording tied to the true end-use design.
+1688 Belt: Ningbo & Yiwu Injection Molding Belt (浙江宁波/义乌亚克力与注塑收纳产业带) | Keyword: `磁吸桌面收纳盒 亚克力化妆品收纳 源头工厂`
+
+### Moso Bamboo Drawer Organizer & Wrap Dispenser (4420.90.80 — 23.2% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-bamboo-home-storage-organizer-hts-4420-sourcing
+Summary: In December 2026, Moso bamboo drawer organizers and kitchen foil/wrap dispensers imported from China classify under HTS 4420.90.80 and pay 23.2% combined US duty: 3.2% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31). Check USDA Lacey Act Phase VII declaration rules before clearing bamboo/wood shipments.
+Arbitrage: Bamboo Organizers (4420.90 = 23.2%) vs. Kitchen Tableware (4419.12 = 23.2%) — Cutting boards and kitchenware in 4419.12/19 sit near identical duty levels, yet metal slide-cutters or stainless-steel foil dispenser blades packaged inside bamboo boxes should not outweigh the wood body. Confirm your broker monitors Chapter 99 Section 232 wood proclamations (9903.76 series) for lumber/furniture changes separate from bamboo grass.
+1688 Belt: Anji (Zhejiang) & Nanping (Fujian) Bamboo Belt (浙江安吉/福建南平楠竹家居产业带) | Keyword: `楠竹抽屉收纳盒 厨房保鲜膜切割盒 源头工厂`
+
+### LED Neon Sign & Motion Sensor Closet Light (9405.42.80 — 22.7% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-led-neon-sign-lighting-hts-9405-tariff-guide
+Summary: In December 2026, USB-C/12V flexible silicone LED neon signs and motion-sensor cabinet lights under HTS 9405.42.80 (non-base-metal housing) pay 22.7% total China duty: 2.7% MFN + 7.5% List 4A + 12.5% 9903.05.31. Note: base-metal aluminum housings (9405.42.60) can jump to 40.2% (25% List 3) or face aluminum derivative scrutiny.
+Arbitrage: Acrylic Backing (9405.42.80 = 22.7%) vs. Metal Housing (9405.42.60 = 40.2%) — Acrylic-backed silicone flex neon signs and plastic sensor bars sit lower than heavy base-metal fixtures. Illuminated commercial advertising signs specifically can also map to 9405.61.60 (5.3% MFN + 25% List 3 + 12.5% = 42.8%). Always specify decorative ambient lighting vs. illuminated storefront signage accurately with your broker.
+1688 Belt: Zhongshan Guzhen & Shenzhen LED Belt (中山古镇/深圳LED灯饰照明产业带) | Keyword: `LED柔性霓虹灯牌 磁吸感应橱柜灯 源头工厂`
+
+### Open-Ear Bluetooth Audio & OWS Earbuds (8518.30.20 — 20% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-bluetooth-earbuds-audio-hts-8518-tariff-calculator
+Summary: In December 2026, TWS and open-ear (OWS) Bluetooth earbuds imported from China classify under HTS 8518.30.20 and pay 20.0% combined US duty: 0.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31). Unlike smart rings (8517.62.00), audio headphones are NOT exempt under heading 9903.05.86.
+Arbitrage: Audio Headphones (8518.30 = 20.0%) vs. Bluetooth Speakers (8518.21 = 20.0%) — Both headphones and single-enclosure loudspeakers enter Free at Column 1 MFN and pay 20.0% combined from China. Watch out for standalone USB-C wireless charging cases sold without earbuds: those convert into static converters under 8504.40.85 (37.5%). Always ship spare cases as warranty replacements cleanly itemized or paired with headsets.
+1688 Belt: Shenzhen & Dongguan Acoustic OEM Belt (深圳/东莞开放式声学与TWS耳机产业带) | Keyword: `不入耳蓝牙耳机 骨传导耳机 私模源头工厂`
+
+### Wooden Montessori Toys & Busy Boards (9503.00.00 — 20% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-wooden-montessori-toys-hts-9503-tariff-calculator
+Summary: In December 2026, wooden Montessori toys, busy boards, and educational puzzles imported from China classify under HTS 9503.00.00 and pay 20.0% combined US duty: 0.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Mandatory CPSC CPC, ASTM F963-23, and small-parts cylinder testing apply.
+Arbitrage: Toy Classification (9503 = 20.0%) vs. Decorative Wood (4420 = 23.2%) — Educational puzzles, stacking rainbows, and toddler busy boards earn duty-free 0% MFN under 9503.00.00 (20.0% total). Adult desk fidgets or wooden keepsake chests can land in 4420.90 (23.2%) without toy design intent. Note: busy boards featuring latches, gears, or LED switches must also satisfy CPSIA battery/button-cell rules (Reese's Law if coin-celled!).
+1688 Belt: Yunhe (Lishui, Zhejiang) China Wooden Toy City (浙江丽水云和木制玩具产业带) | Keyword: `蒙特梭利早教木制玩具 忙碌板 榉木水性漆 云和源头工厂`
+
+### Weighted Plushies & Custom Stuffed Animals (9503.00.00 — 20% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-plush-toys-stuffed-animals-hts-9503-sourcing
+Summary: In December 2026, stuffed plush animals and weighted anxiety plushies imported from China classify under HTS 9503.00.00 and pay 20.0% combined US duty: 0.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Vacuum compression cuts ocean freight CBM by up to 68%.
+Arbitrage: Toy Plush (9503 = 20.0%) vs. Decorative Throw Pillow (9404.90 = 26.0%–38.5%) — Shape and marketing determine duty! Animal-shaped plushies clearly fall in 9503.00.00 (20.0% total). Square/cylindrical weighted cushions without creature features can fall under 9404.90.10/20 pillows (6% MFN + 7.5% + 12.5% = 26.0%+). Confirm creature-form construction and keep invoices consistent with product imagery.
+1688 Belt: Yangzhou (Jiangsu) & Qingdao Plush Cluster (江苏扬州毛绒玩具产业带) | Keyword: `加重安抚毛绒玩具 真空压缩公仔 来图打样 扬州源头工厂`
+
+### 1200GSM Microfiber Car Drying Towels (6307.10.20 — 24.1% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-microfiber-cleaning-cloth-towel-hts-6307-calculator
+Summary: In December 2026, twisted-loop microfiber car drying towels and household cleaning cloths imported from China classify under HTS 6307.10.20 and pay 24.1% combined US duty: 4.1% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Ensure edge stitching avoids bath-towel classification (6302.60/93).
+Arbitrage: Cleaning Cloths (6307.10.20 = 24.1%) vs. Bath/Gym Towels (6302.93 = 29.6%) — Exact commercial function saves 5.5% in duty: automotive detailing towels, dishcloths, and floor dusters qualify under 6307.10.20 (24.1%). Marketed as personal bath or gym body towels, polyester terry goods shift to HTS 6302.93.20 (9.6% MFN + 7.5% + 12.5% = 29.6%). Confirm non-scratch edgeless ultrasonic cuts and exact automotive labeling on retail sleeves.
+1688 Belt: Gaoyang (Hebei) & Changshu (Jiangsu) Textile Towel Belt (河北高阳/江苏常熟毛巾产业带) | Keyword: `1200GSM双面辫子收水毛巾 汽车擦车巾 高阳源头工厂`
+
+### Rose Quartz Gua Sha & Stainless Cryo Globes (7116.20.40 — 26.5% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-beauty-jade-roller-gua-sha-hts-7116-tariff-guide
+Summary: In December 2026, natural rose quartz, jade, and obsidian Gua Sha scrapers imported from China classify under HTS 7116.20.40 and pay 26.5% combined US duty: 6.5% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Never bundle stainless cryo globes without checking Chapter 73/Sec 232 rules.
+Arbitrage: Natural Stone (7116.20 = 26.5%) vs. Resin/Glass Imitations (3926 / 7013) — Genuine semiprecious stone tools clear under 7116.20.40 (26.5%). Dyed glass cryo globes filled with antifreeze gel fall under Chapter 70 glassware (7013.99 / 7020), while molded acrylic/resin Gua Sha scrapers move to 3926.90.99 (25.3%). Note FTC Truth-in-Advertising risk: calling dyed resin 'Xiuyan Jade' triggers heavy FTC/Amazon suspensions.
+1688 Belt: Donghai (Jiangsu) & Huizhou Boluo Crystal Belt (江苏东海水晶/广东博罗玉石加工带) | Keyword: `天然粉晶刮痧板 不锈钢冰波球 源头工厂 礼盒定制`
+
+### DIY Cluster Lashes & Cosmetic Brush Sets (9603.30.60 — 20% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-false-eyelashes-cosmetic-brushes-hts-9603-sourcing
+Summary: In December 2026, cosmetic brush sets (valued >10¢ each) under HTS 9603.30.60 and synthetic false eyelashes under HTS 6704.19.00 imported from China both pay 20.0% combined US duty: 0.0% MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Kits including lash bond/seal glue trigger FDA MoCRA compliance.
+Arbitrage: Duty Is Equal (20.0%), But Lash Glue Triggers FDA MoCRA & Hazmat Shipping — Cluster lashes (6704.19.00) and brush sets (9603.30.60) both enjoy 0% MFN. The costly pitfall is adhesive! Shipping cyanoacrylate bond-and-seal tubes inside DIY kits triggers FDA MoCRA cosmetic facility registration, ingredient INCI labeling, and DG air-freight inspection delays. Keep adhesive SDS/MSDS files airtight or fulfill liquids domestically.
+1688 Belt: Pingdu (Qingdao, Shandong) Lash Capital & Cangzhou Brushes (山东平度假睫毛/河北沧州化妆刷) | Keyword: `分段式假睫毛 懒人三部曲套装 平度源头工厂`
+
+### Pop-Up Automatic Camping Tent (6306.22.90 — 28.8% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-camping-tent-outdoor-gear-hts-6306-tariff-calculator
+Summary: In December 2026, pop-up and family synthetic camping tents imported from China classify under HTS 6306.22.90 and pay 28.8% combined US duty: 8.8% MFN base, 7.5% List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31). Qualified ultralight backpacking tents meeting 6306.22.10 dimensions save 8.8% (20.0% total!).
+Arbitrage: 8.8% Duty Engineering: Standard Tent (28.8%) vs. Backpacking 6306.22.10 (20.0%) — USITC grants 0% Column 1 MFN duty under 6306.22.10 ONLY if a synthetic tent meets three strict criteria: designed for 1–2 persons, packed floor area ≤ 4 m², AND packed weight ≤ 2.95 kg (6.5 lb) including poles/stakes/carry bag (check exact CBP definition of carry-size/pole specs!). Family 4-person hydraulic tents remain in 6306.22.90 at 28.8%.
+1688 Belt: Xiamen (Fujian) & Ningbo/Jinhua Outdoor Cluster (浙江金华/宁波/厦门户外帐篷产业带) | Keyword: `全自动液压缩杆帐篷 210D涂银黑胶防晒 户外源头工厂`
+
+### T700 Raw Carbon Pickleball Paddle (9506.59.80 — 24% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-pickleball-paddle-sports-hts-9506-sourcing-guide
+Summary: In December 2026, T700 raw carbon fiber pickleball paddles imported from China classify under HTS 9506.59.80 and pay 24.0% combined US duty: 4.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31). Fabric resistance bands under 9506.91.00.30 carry 24.6% total.
+Arbitrage: Solo Paddles (9506.59 = 24.0%) vs. Gift Sets With Bags (Check 4202 Split) — Raw carbon paddles and polypropylene honeycomb rackets clear at 24.0% under 9506.59.80, and standalone plastic perforated pickleballs sit under 9506.69/9506.99. Warning: if bundling paddles with bulky nylon sling bags, itemize bag cost clearly—customs officers can apply 4202.92.31 (37.6%) if a high-value backpack dominates the shipment!
+1688 Belt: Huizhou & Xiamen Carbon Composite Cluster (广东惠州/福建厦门碳纤维球拍产业带) | Keyword: `T700碳纤维匹克球拍 热压一体成型 USAPA源头工厂`
+
+### 4K Car Dashcam & Wireless CarPlay Screen (8525.89.40 — 20% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-car-dashcam-auto-accessories-hts-8525-calculator
+Summary: In December 2026, 4K car dashcams imported from China classify under HTS 8525.89.40 and pay 20.0% combined US duty: 0.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor duty (9903.05.31). Separate wireless CarPlay touchscreens (no camera) land in 8528.59 or 8527 and must be declared separately.
+Arbitrage: Dashcam (8525.89 = 20.0%) vs. Portable CarPlay Display (8528.59 = 20.0%–37.5%) — Pure camera recorders enjoy duty-free MFN (20.0% all-in with Sec 301 + 9903.05.31). Watch out if bundling a separate 12V-to-5V USB cigarette hardwire kit or external GPS mount—unneeded copper cables or static converters billed separately risk 37.5% (8504.40) or April 2026 Sec 232 copper cable scrutiny.
+1688 Belt: Shenzhen Bao'an & Longhua Auto Electronics Belt (深圳宝安/龙华车载电子产业带) | Keyword: `4K隐藏式行车记录仪 无线CarPlay车载屏 深圳源头工厂`
+
+### PVD 18K Gold Waterproof 316L Jewelry (7117.19.90 — 31% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-jewelry-stainless-steel-ring-hts-7117-sourcing
+Summary: In December 2026, waterproof 18K PVD gold-plated 316L stainless steel rings, necklaces, and earrings imported from China classify under HTS 7117.19.90 and pay 31.0% combined US duty: 11.0% Column 1 MFN base, 7.5% Section 301 List 4A (9903.88.15), and 12.5% forced-labor surcharge (9903.05.31).
+Arbitrage: 316L Fashion Jewelry (31.0%) vs. Solid Gold/Silver (7113) & Smart Rings (7.5%) — Imitation stainless jewelry carries one of the lowest EXW unit costs (¥6–¥12) and tiny 0.08 kg air weights, keeping margins above 60% even at 31.0% tariff. Compare against solid sterling silver 7113.11 (5%–13.5% MFN + 7.5% + 12.5%) and BLE smart rings 8517.62.00 (7.5% total—save 23.5% by never declaring smart rings as 7117!).
+1688 Belt: Dongguan Chang'an & Yiwu Jewelry Belt (广东东莞长安/义乌不锈钢饰品产业带) | Keyword: `316L钛钢不掉色饰品 炉内真金电镀18K 东莞源头工厂`
+
+### Custom Magnetic Folding Gift Boxes (4819.20.00 — 37.5% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-custom-packaging-gift-boxes-hts-4819-calculator
+Summary: In December 2026, empty folding paperboard and magnetic-closure gift boxes imported from China classify under HTS 4819.20.00 and pay 37.5% combined US duty: 0.0% MFN base, 25.0% Section 301 List 3 (9903.88.03), and 12.5% forced-labor surcharge (9903.05.31). Remember: corrugated mailer boxes (4819.10) also pay 37.5%, so flat-packing is vital.
+Arbitrage: Ship Empty Boxes Inside China vs. Standalone Empty Imports (37.5%) — When your 1688 print plant ships flat boxes domestically to your product factory (e.g., for candles, watches, or Gua Sha) so products arrive packed inside fitted retail boxes, GRI 5(a) classifies the box at the PRODUCT's duty rate (often 20%–26.5%) instead of paying 37.5% standalone—AND saves double domestic freight!
+1688 Belt: Shenzhen, Dongguan & Wenzhou Longgang Print Hub (深圳/东莞/温州龙港印刷包装带) | Keyword: `折叠磁吸礼盒 烫金飞机盒定制 源头印刷厂`
+
+### SK5 Pruning Shears & Garden Hand Tools (8201.50.00 — 39.3% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-gardening-tools-planter-pots-hts-8201-sourcing-guide
+Summary: In December 2026, one-handed SK5 carbon-steel pruning shears (secateurs) imported from China classify under HTS 8201.50.00 and pay 39.3% combined US duty: 1.8% Column 1 MFN (specific rate eq. 1¢ each + 2.8% ad val. approx.), 25.0% Section 301 List 3 (9903.88.03), and 12.5% forced-labor duty (9903.05.31). Confirm Sec 232 scope on stainless sets.
+Arbitrage: Specific + Ad Valorem Base Duties + Check Ceramic/Plastic Planter Alternatives — Many Chapter 82 garden tools carry compound base duties (e.g., 1¢/each + 2.8% on 8201.50.00) plus 25% List 3 plus 12.5% 9903.05.31 (~39.3% total). Pairing shears with terracotta or self-watering PP plastic planters (3926.90 = 25.3%) dilutes total duty if itemized accurately. Always verify whether forged steel blades trigger an Annex I-B 9903.82 review before declaring 9903.05.90.
+1688 Belt: Yangjiang (Guangdong) & Yongkang (Zhejiang) Hardware Belt (广东阳江/浙江永康五金园艺带) | Keyword: `SK5果树修枝剪 不锈钢园艺工具套装 阳江源头工厂`
+
+### 1688 True Factory Verification & Middleman Filter (3926.10.00 — 23.9% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-factory-verification-guide
+Summary: To verify a real Chinese factory on 1688.com in 30 seconds, open the supplier's Business License (工商执照 / 经营范围) and confirm it contains 生产 (Production), 制造 (Manufacturing), or 加工 (Processing)—not solely 批发/贸易/电子商务 (Trading). Combine Bull Head/Super Factory badges, ≥28% 30-day repurchase rate (回头率), ≥2,000 m² plant area, and industrial-belt match.
+Arbitrage: Why Filtering Trading Middlemen Saves 25%–45% EXW—Beating Tariff Hikes — After the July 24, 2026 forced-labor surcharge (9903.05.31, +12.5%), buyers can no longer afford hidden domestic markups. A 1688 trading company adds 20%–35% on top of factory EXW, AND US customs charges your 20%–48% duty percentage on that INFLATED declared price—compounding the overpayment on every container.
+1688 Belt: Tier-1 Verified China Industrial Clusters (源头产业带直采) | Keyword: `源头工厂 生产加工 超级工厂`
+
+### 1688 to Amazon FBA & TikTok Shop Landed Cost Engine (3926.10.00 — 23.9% Dec 2026)
+URL: https://www.nexuschinabiz.com/1688-to-amazon-fba-calculator
+Summary: True 1688-to-Amazon FBA landed cost in December 2026 equals: (EXW RMB ÷ 6.71 FX) + China inland & 3PL FNSKU prep ($0.45–$0.75/unit) + Air/Matson DDP freight ($2.20–$5.80/kg) + stacked US customs duty (MFN + Sec 301 List + 12.5% 9903.05.31 or Sec 232) + MPF/HMF (~0.47%). Multiply net margin only after referral and fulfillment fees.
+Arbitrage: Why Matson Sea DDP ($2.20/kg) Beats Air DDP ($5.80/kg) After July 2026 — The +12.5% July 2026 tariff layer compressed impulse-item margins by $0.60–$3.50/unit. Moving replenishments from Air DDP ($5.80/kg) to Matson Express Sea DDP ($2.20/kg, ~12–16 days port-to-port) recovers $1.62 per 0.45 kg unit—frequently neutralizing the entire forced-labor tariff hike.
+1688 Belt: Any China Industrial Belt via Yiwu / Shenzhen 3PL Consolidation | Keyword: `跨境专供 亚马逊FBA源头工厂`
+
+### China Section 301, 9903.05.31 & Sec 232 Calculator (8509.80.50 — 41.4% Dec 2026)
+URL: https://www.nexuschinabiz.com/china-section-301-tariff-hts-calculator
+Summary: In December 2026, US-China tariffs stack additively on entered customs value—never compounding on top of each other: Column 1 MFN + 2018 Section 301 List (25% Lists 1–3, 7.5% List 4A, or 0% List 4B) + 12.5% Section 301 Forced Labor (9903.05.31, effective July 24, 2026). Key exemptions: 9903.05.86 (Note 52(b) tech lines) and 9903.05.90 (covered Sec 232 metal goods).
+Arbitrage: Three Biggest 2026 China Tariff Calculation Errors Made by Online Tools — 1) Using pre-July-24 rates missing 9903.05.31 (+12.5%). 2) Blindly double-stacking +12.5% on top of Section 232 metal goods (violating 9903.05.90). 3) Applying duties to CIF shipping instead of customs transaction value (EXW/FOB separable freight). Always verify every Chapter 99 code against USITC Rev 22 and CBP CSMS 69326983.
+1688 Belt: All China Export Ports (Shenzhen, Ningbo, Shanghai, Qingdao) | Keyword: `美规认证 跨境出口源头工厂`
+
+
+## Official Links & Support
+- Main Tool: https://www.nexuschinabiz.com/
+- GitHub: https://github.com/smartimberwolf-coder/sinoscout
+- Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- Support: smartimberwolf@gmail.com

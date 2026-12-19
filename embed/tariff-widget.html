@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Embed 2026 US-China Tariff Calculator | SinoScout™</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans p-4">
+  <div class="max-w-xl mx-auto bg-slate-900 border border-slate-700 rounded-2xl p-4 sm:p-5 space-y-4 shadow-xl">
+    <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2.5">
+      <div>
+        <div class="text-sm font-extrabold text-white">2026 US-China Tariff &amp; Landed Cost Widget</div>
+        <div class="text-[11px] text-teal-400">Incl. 9903.05.31 (+12.5%) &amp; Sec 232 · FX 6.71</div>
+      </div>
+      <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">Dec 2026</span>
+    </div>
+    <div class="grid grid-cols-2 gap-3 text-xs">
+      <div><label for="wRmb" class="block text-slate-300 font-semibold mb-1">EXW Price (¥ RMB)</label><input id="wRmb" type="number" value="35" step="1" class="wi w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold" /></div>
+      <div><label for="wWt" class="block text-slate-300 font-semibold mb-1">Weight (kg)</label><input id="wWt" type="number" value="0.48" step="0.05" class="wi w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold" /></div>
+      <div>
+        <label for="wHts" class="block text-slate-300 font-semibold mb-1">Category Duty (Dec 2026)</label>
+        <select id="wHts" class="wi w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-2 text-white font-semibold">
+          <option value="7.5">Smart Ring 8517.62 (7.5% · .86 Exempt)</option>
+          <option value="16.7" selected>Electric Grinder 8509.40 (16.7%)</option>
+          <option value="20.0">Toys / Earbuds (20.0%)</option>
+          <option value="22.0">Sunglasses 9004.10 (22.0%)</option>
+          <option value="22.4">Dog Collar 4201.00 (22.4%)</option>
+          <option value="23.4">Silicone Kitchenware (23.4%)</option>
+          <option value="27.0">Steel Tumbler 7323.93 (27.0% · Sec 232)</option>
+          <option value="37.5">MagSafe Charger / Boxes (37.5%)</option>
+          <option value="37.6">Travel Backpack 4202.92 (37.6%)</option>
+          <option value="41.2">Manual Grinder 8210.00 (41.2%)</option>
+          <option value="48.2">Yoga Leggings 6104.63 (48.2%)</option>
+        </select>
+      </div>
+      <div>
+        <label for="wShip" class="block text-slate-300 font-semibold mb-1">DDP Freight</label>
+        <select id="wShip" class="wi w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-2 text-white font-semibold">
+          <option value="2.2" selected>Matson Sea ($2.20/kg)</option>
+          <option value="5.8">Air DDP ($5.80/kg)</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid grid-cols-3 gap-2.5 text-center pt-1">
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-2.5"><div class="text-[10px] text-slate-400">EXW USD</div><div id="wExw" class="text-base font-extrabold text-white">$5.22</div></div>
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-2.5"><div class="text-[10px] text-slate-400">US Duty</div><div id="wDuty" class="text-base font-extrabold text-amber-300">$0.87</div></div>
+      <div class="bg-slate-950 border border-teal-500/40 rounded-xl p-2.5"><div class="text-[10px] text-slate-400">Landed Cost</div><div id="wLand" class="text-base font-extrabold text-teal-300">$7.72</div></div>
+    </div>
+    <div class="flex items-center justify-between text-[11px] text-slate-400 pt-2 border-t border-slate-800">
+      <span>Powered by <a href="https://www.nexuschinabiz.com/china-section-301-tariff-hts-calculator" target="_blank" rel="noopener" class="text-teal-400 font-bold hover:underline">SinoScout · Nexus China Biz</a></span>
+      <a href="https://www.nexuschinabiz.com/2026-us-china-tariff-stacking-table" target="_blank" rel="noopener" class="hover:text-white">60-SKU Table ↗</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      function go() {
+        var rmb = parseFloat(document.getElementById('wRmb').value) || 0;
+        var wt = parseFloat(document.getElementById('wWt').value) || 0;
+        var duty = parseFloat(document.getElementById('wHts').value) || 0;
+        var ship = parseFloat(document.getElementById('wShip').value) || 2.2;
+        var exw = rmb / 6.71;
+        var d = exw * (duty / 100);
+        var land = exw + d + (wt * ship) + 0.57;
+        document.getElementById('wExw').textContent = '$' + exw.toFixed(2);
+        document.getElementById('wDuty').textContent = '$' + d.toFixed(2);
+        document.getElementById('wLand').textContent = '$' + land.toFixed(2);
+      }
+      document.querySelectorAll('.wi').forEach(function (el) { el.addEventListener('input', go); el.addEventListener('change', go); });
+      go();
+    })();
+  </script>
+</body>
+</html>
