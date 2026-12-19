@@ -3,6 +3,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "sinoscout.vercel.app"
+        }
+      ],
+      "destination": "https://www.nexuschinabiz.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
