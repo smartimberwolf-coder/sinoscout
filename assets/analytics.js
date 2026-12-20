@@ -1,16 +1,13 @@
 /**
  * SinoScout™ V4.0 — Zero-cost Analytics Hook (Cloudflare Web Analytics + Microsoft Clarity)
  *
- * Replace the empty strings below once you activate your free accounts (both $0 forever):
- *   1. Cloudflare Web Analytics: https://dash.cloudflare.com/ -> Analytics & Logs -> Web Analytics
- *   2. Microsoft Clarity:        https://clarity.microsoft.com/ -> New Project -> Project ID
- *
- * Also tracks AI search referrals (chatgpt.com, perplexity.ai, claude.ai, gemini.google.com)
- * locally in console debug mode without collecting any PII or cookies.
+ * Tracks pageviews via Cloudflare Web Analytics, session replays/heatmaps via Microsoft Clarity,
+ * AI & syndication referrers (chatgpt.com, perplexity.ai, claude.ai, gemini.google.com, substack, medium, github),
+ * and key conversion funnel clicks (Creem checkout, sample dossier, dataset downloads) with zero PII.
  */
 (function () {
-  var CF_BEACON_TOKEN = ''; // e.g. 'abcdef1234567890...'
-  var CLARITY_PROJECT_ID = ''; // e.g. 'abc123xyz'
+  var CF_BEACON_TOKEN = '20225d76347f4f378823874bb98d8e02';
+  var CLARITY_PROJECT_ID = 'zvui57knce';
 
   if (CF_BEACON_TOKEN) {
     var cf = document.createElement('script');
@@ -28,15 +25,65 @@
     })(window, document, 'clarity', 'script', CLARITY_PROJECT_ID);
   }
 
-  // Lightweight privacy-safe AI referrer event tagging (no cookies, no external ping if unconfigured)
+  function clarityTag(key, val) {
+    try {
+      if (typeof window.clarity === 'function') {
+        window.clarity('set', key, val);
+      }
+    } catch (e) {}
+  }
+
+  function clarityEvent(name) {
+    try {
+      if (typeof window.clarity === 'function') {
+        window.clarity('event', name);
+      }
+    } catch (e) {}
+  }
+
+  // Lightweight privacy-safe AI & distribution referrer tagging
   try {
     var ref = (document.referrer || '').toLowerCase();
     var aiHosts = ['chatgpt.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'copilot.microsoft.com', 'bing.com'];
+    var distHosts = ['substack.com', 'medium.com', 'github.com', 'news.ycombinator.com', 'saashub.com', 'sourceforge.net', 'alternativeto.net', 'youtube.com', 'linkedin.com'];
+    var matched = '';
+    var isAi = false;
+
     for (var i = 0; i < aiHosts.length; i++) {
       if (ref.indexOf(aiHosts[i]) !== -1) {
-        window.__sinoscoutReferrer = aiHosts[i];
+        matched = aiHosts[i];
+        isAi = true;
         break;
       }
     }
+    if (!matched) {
+      for (var j = 0; j < distHosts.length; j++) {
+        if (ref.indexOf(distHosts[j]) !== -1) {
+          matched = distHosts[j];
+          break;
+        }
+      }
+    }
+    if (matched) {
+      window.__sinoscoutReferrer = matched;
+      clarityTag('traffic_source', matched);
+      clarityTag('is_ai_referrer', isAi ? 'yes' : 'no');
+    }
+  } catch (e) {}
+
+  // Track key funnel clicks (Creem checkout, sample dossier, open dataset downloads)
+  try {
+    document.addEventListener('click', function (ev) {
+      var el = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!el) return;
+      var href = (el.getAttribute('href') || '').toLowerCase();
+      if (href.indexOf('creem.io/payment') !== -1) {
+        clarityEvent('click_creem_checkout');
+      } else if (href.indexOf('/sample-dossier') !== -1) {
+        clarityEvent('click_sample_dossier');
+      } else if (href.indexOf('/data/us-china-hts-2026.') !== -1) {
+        clarityEvent('click_dataset_download');
+      }
+    }, { passive: true });
   } catch (e) {}
 })();

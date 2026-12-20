@@ -43,6 +43,7 @@ const ORG_SCHEMA = {
     'https://github.com/smartimberwolf-coder/sinoscout',
     'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset',
     'https://medium.com/@smartimberwolf',
+    'https://nexuschinabiz.substack.com',
     'https://www.producthunt.com/products/sinoscout',
     'https://www.saashub.com/sinoscout-alternatives',
     CREEM_STORE
