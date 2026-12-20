@@ -1075,6 +1075,10 @@ function buildCbpIor2027Page() {
       operatingSystem: 'All',
       dateModified: UPDATED,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      sameAs: [
+        'https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec',
+        'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset/blob/main/docs/cbp-foreign-ior-ctpat-jan-5-2027-guide.md'
+      ],
       description: 'Interactive compliance checker for CBP EO 14411 Foreign Importer of Record Interim Final Rule (19 CFR Part 110, 91 FR 70005, Dec 11 2026 CSMS #70652318).'
     },
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
@@ -1721,11 +1725,17 @@ const llmsTxt = `# SinoScout™ by Nexus China Biz (${VERSION} — Updated ${UPD
 ## Category Calculators (Dec 2026 Active Rates — CN Origin)
 ${pages.map(p => `- [${p.productName} (HTS ${p.hts} · ${p.activeTotalPct}% · EXW ¥${p.rmb})](${p.url})`).join('\n')}
 
+## Published External Research & Syndication
+- [Medium: Electric vs. Manual Coffee Grinders (24.5% US Tariff Gap)](https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807)
+- [Substack: The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026](https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation)
+- [LinkedIn: January 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec)
+
 ## Contact & Entity Identity
 - Brand: SinoScout™ by Nexus China Biz (NOT affiliated with sinoscout.com)
 - Official Domain: ${SITE}/
 - GitHub: https://github.com/smartimberwolf-coder/sinoscout
 - Open Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- Substack: https://nexuschinabiz.substack.com
 - Support: ${SUPPORT_EMAIL}
 `;
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), llmsTxt, 'utf8');
@@ -1770,6 +1780,10 @@ Arbitrage: ${p.tariffArbitrage.headline} — ${p.tariffArbitrage.body}
 - Main Tool: ${SITE}/
 - GitHub: https://github.com/smartimberwolf-coder/sinoscout
 - Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- Substack: https://nexuschinabiz.substack.com
+- Medium (Coffee Grinder 24.5% Gap): https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807
+- Substack (9903.05.31 & Sec 232): https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation
+- LinkedIn (Jan 5, 2027 CBP Foreign IOR): https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec
 - Support: ${SUPPORT_EMAIL}
 `;
 fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), llmsFull, 'utf8');

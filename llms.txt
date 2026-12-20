@@ -47,9 +47,15 @@
 - [1688 to Amazon FBA & TikTok Shop Landed Cost Engine (HTS 3926.10.00 · 23.9% · EXW ¥24)](https://www.nexuschinabiz.com/1688-to-amazon-fba-calculator)
 - [China Section 301, 9903.05.31 & Sec 232 Calculator (HTS 8509.80.50 · 41.4% · EXW ¥65)](https://www.nexuschinabiz.com/china-section-301-tariff-hts-calculator)
 
+## Published External Research & Syndication
+- [Medium: Electric vs. Manual Coffee Grinders (24.5% US Tariff Gap)](https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807)
+- [Substack: The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026](https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation)
+- [LinkedIn: January 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec)
+
 ## Contact & Entity Identity
 - Brand: SinoScout™ by Nexus China Biz (NOT affiliated with sinoscout.com)
 - Official Domain: https://www.nexuschinabiz.com/
 - GitHub: https://github.com/smartimberwolf-coder/sinoscout
 - Open Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
+- Substack: https://nexuschinabiz.substack.com
 - Support: smartimberwolf@gmail.com
