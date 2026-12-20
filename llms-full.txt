@@ -10,7 +10,7 @@ Last Verified: 2026-12-19 | FX Default: 1 USD = 6.71 CNY | License: MIT (dataset
 - **Exemption 9903.05.90 (U.S. Note 52(f))**: Exempts covered Section 232 Annex I-B steel/aluminum/copper derivatives (`9903.82.09`, +25% full customs value) from double-stacking +12.5% `9903.05.31`. Example: `7323.93.00` = 2.0% + 25.0% = **27.0%**, NOT 39.5%.
 - **De Minimis Section 321**: Suspended globally August 29, 2025.
 - **Formal Entry Fees**: MPF `0.3464%` + Ocean HMF `0.125%` (~0.47% total on sea freight).
-- **Upcoming Deadline**: January 5, 2027 CBP Foreign Importer of Record rule requires DDP foreign IORs to be CTPAT-validated (or use a CTPAT-validated broker).
+- **Upcoming Deadline (Jan 5, 2027 — Updated Dec 11, 2026 CSMS #70652318)**: CBP's EO 14411 Foreign Importer of Record rule (91 FR 70005, new 19 CFR Part 110) requires U.S. vs. Foreign IOR declarations on Forms 3461/7501 starting Jan 5, 2027; non-CTPAT foreign IORs need a CTPAT-validated licensed broker (temporarily certified or validated per CSMS #70652318; ACE issues warnings instead of rejections through May 5, 2027; delayed broker verification due May 5–6, 2027). Interactive checker: https://www.nexuschinabiz.com/cbp-foreign-ior-ctpat-2027-checker
 
 ## 60-SKU Verified December 2026 Tariff Table
 | ID | Product | HTS Code | MFN | Sec 301 | 9903.05.31 | Sec 232 | Total Dec 2026 | EXW (RMB/USD) | Belt | URL |

@@ -10,6 +10,7 @@
 - [60-SKU JSON Dataset (MIT License)](https://www.nexuschinabiz.com/data/us-china-hts-2026.json)
 - [HTS 9903.05.31 (+12.5%) Calculator & Exemptions](https://www.nexuschinabiz.com/hts-9903-05-31-china-tariff-calculator)
 - [Section 232 9903.82.09 vs 9903.05.90 Non-Stacking Guide](https://www.nexuschinabiz.com/section-232-9903-82-09-vs-9903-05-90-exemption)
+- [Jan 5, 2027 CBP Foreign IOR & CTPAT DDP Risk Checker (CSMS #70652318)](https://www.nexuschinabiz.com/cbp-foreign-ior-ctpat-2027-checker)
 - [Coffee Grinder 8509.40 vs 8210.00 (24.5% Arbitrage)](https://www.nexuschinabiz.com/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage)
 - [Redacted Sample Pro Sourcing Dossier ($29 one-time)](https://www.nexuschinabiz.com/sample-dossier)
 - [Full Tool Directory](https://www.nexuschinabiz.com/directory)

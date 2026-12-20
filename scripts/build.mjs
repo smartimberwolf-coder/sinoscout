@@ -102,6 +102,7 @@ function headerHtml() {
         <a href="/2026-us-china-tariff-stacking-table" class="hover:text-teal-300 transition">60-SKU Table</a>
         <a href="/hts-9903-05-31-china-tariff-calculator" class="hover:text-teal-300 transition">9903.05.31 Guide</a>
         <a href="/section-232-9903-82-09-vs-9903-05-90-exemption" class="hover:text-teal-300 transition">Sec 232 Rules</a>
+        <a href="/cbp-foreign-ior-ctpat-2027-checker" class="hover:text-teal-300 transition">Jan 5 IOR</a>
         <a href="/1688-factory-verification-guide" class="hover:text-teal-300 transition">Factory Verifier</a>
         <a href="/sample-dossier" class="hover:text-teal-300 transition">Sample Dossier</a>
       </nav>
@@ -174,6 +175,7 @@ const specialMeta = {
   'hts-9903-05-31-china-tariff-calculator': { slug: 'hts-9903-05-31-china-tariff-calculator', category: 'Legal Guide', label: '9903.05.31 (+12.5%) Calculator', sub: 'Note 52 Exemptions & CSMS 69326983' },
   '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage': { slug: '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage', category: 'Arbitrage', label: 'Coffee Grinder 8509 vs 8210 (24.5% Gap)', sub: '16.7% Electric vs 41.2% Manual' },
   'section-232-9903-82-09-vs-9903-05-90-exemption': { slug: 'section-232-9903-82-09-vs-9903-05-90-exemption', category: 'Sec 232', label: 'Sec 232 9903.82.09 vs 9903.05.90', sub: 'Prevent 12.5% Double-Stacking' },
+  'cbp-foreign-ior-ctpat-2027-checker': { slug: 'cbp-foreign-ior-ctpat-2027-checker', category: 'Jan 5 2027 Rule', label: 'CBP Foreign IOR & CTPAT Checker', sub: '19 CFR Part 110 · CSMS 70652318' },
   'sample-dossier': { slug: 'sample-dossier', category: 'Preview', label: 'Redacted Pro Sourcing Dossier Sample', sub: 'See Exact $29 Deliverable' },
   'directory': { slug: 'directory', category: 'Hub', label: 'Full Tool & Category Directory', sub: 'All Calculators & Datasets' }
 };
@@ -864,12 +866,12 @@ function build9903Page() {
         <li class="bg-slate-950 border border-slate-800 rounded-lg p-3"><strong class="text-slate-200">9903.05.91:</strong> Humanitarian donations.</li>
         <li class="bg-slate-950 border border-slate-800 rounded-lg p-3"><strong class="text-slate-200">9903.05.92:</strong> Informational materials (books, printed media).</li>
       </ul>
-      <div class="pt-2 text-xs text-slate-400">2026–2027 Compliance Watch: <strong class="text-white">January 5, 2027 CBP Foreign Importer of Record Rule</strong> — foreign sellers shipping DDP must be CTPAT-validated or use a CTPAT-validated US customs broker.</div>
+      <div class="pt-2 text-xs text-slate-400">2026–2027 Compliance Watch: <strong class="text-white">January 5, 2027 CBP Foreign Importer of Record Rule</strong> — check whether your U.S. LLC or Chinese DDP forwarder triggers CTPAT broker requirements (<a href="/cbp-foreign-ior-ctpat-2027-checker" class="text-teal-400 hover:underline">Run Free Jan 5 IOR Checker →</a>).</div>
     </section>
 
     ${ctaBlockHtml('9903.05.31 / Note 52', 'Verified China Factories')}
     <section id="faq" class="space-y-2.5">${faqs.map(([q, a]) => `<details open class="bg-slate-900/70 border border-slate-800 rounded-xl p-4"><summary class="font-bold text-sm text-white cursor-pointer">${esc(q)}</summary><p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">${esc(a)}</p></details>`).join('')}</section>
-    ${relatedLinksHtml(['china-section-301-tariff-hts-calculator', 'section-232-9903-82-09-vs-9903-05-90-exemption', '2026-us-china-tariff-stacking-table', '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage', '1688-smart-watch-fitness-tracker-hts-8517-tariff-guide', '1688-sunglasses-blue-light-glasses-hts-9004-calculator'])}
+    ${relatedLinksHtml(['cbp-foreign-ior-ctpat-2027-checker', 'china-section-301-tariff-hts-calculator', 'section-232-9903-82-09-vs-9903-05-90-exemption', '2026-us-china-tariff-stacking-table', '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage', '1688-smart-watch-fitness-tracker-hts-8517-tariff-guide'])}
   </main>
   ${footerHtml()}
   <script>
@@ -1045,9 +1047,335 @@ function buildSec232Page() {
 
     ${ctaBlockHtml('Sec 232 / 9903.82.09', 'Yongkang & Dongguan Metal Plants')}
     <section id="faq" class="space-y-2.5">${faqs.map(([q, a]) => `<details open class="bg-slate-900/70 border border-slate-800 rounded-xl p-4"><summary class="font-bold text-sm text-white cursor-pointer">${esc(q)}</summary><p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">${esc(a)}</p></details>`).join('')}</section>
-    ${relatedLinksHtml(['1688-stainless-steel-tumbler-hts-7323-sourcing', '1688-gardening-tools-planter-pots-hts-8201-sourcing-guide', 'hts-9903-05-31-china-tariff-calculator', '2026-us-china-tariff-stacking-table', 'china-section-301-tariff-hts-calculator', '1688-factory-verification-guide'])}
+    ${relatedLinksHtml(['cbp-foreign-ior-ctpat-2027-checker', '1688-stainless-steel-tumbler-hts-7323-sourcing', '1688-gardening-tools-planter-pots-hts-8201-sourcing-guide', 'hts-9903-05-31-china-tariff-calculator', '2026-us-china-tariff-stacking-table', 'china-section-301-tariff-hts-calculator'])}
   </main>
   ${footerHtml()}
+</body>
+</html>`;
+}
+
+function buildCbpIor2027Page() {
+  const slug = 'cbp-foreign-ior-ctpat-2027-checker';
+  const canonical = `${SITE}/${slug}`;
+  const faqs = [
+    ["What changes on January 5, 2027 under CBP's Foreign Importer of Record rule?", "Issued under Executive Order 14411 (91 FR 70005, new 19 CFR Part 110 and amended Parts 111, 141, 142, 171), every consumption entry must declare U.S. vs. Foreign IOR status, and non-CTPAT foreign IORs must clear via a CTPAT-validated licensed U.S. customs broker. Per CBP's December 11, 2026 CSMS #70652318 update, ACE issues warning messages instead of rejections through May 5, 2027 and temporarily allows CTPAT-certified brokers."],
+    ["Does a foreign-owned U.S. LLC qualify as a U.S. Importer of Record in 2027?", "Not automatically. Under 19 CFR 110.2, having a U.S. address, EIN, or LLC is no longer enough. A U.S. business entity must be located and organized in the U.S. AND either have at least 51% beneficial ownership and control by U.S. citizens or lawful permanent residents, OR maintain direct ownership (not a lease or holding company) of unencumbered U.S. real property worth at least 100% of prior-year entered value or $20 million, whichever is greater."],
+    ["How does the January 5, 2027 rule affect Chinese DDP freight forwarders?", "Under 19 CFR 141.21(b)(2), if a non-CTPAT foreign DDP freight forwarder is not the owner or purchaser of the imported merchandise, a CTPAT-validated licensed customs broker must make entry AND act as the Importer of Record. Foreign AEO/MRA status and CTPAT validation held solely as a consolidator do not qualify; the broker must be CTPAT-validated as a licensed customs broker under 19 U.S.C. 1641."],
+    ["What did CBP announce on December 11, 2026 in CSMS # 70652318?", "CBP announced transition flexibility for initial implementation: (1) foreign IORs may temporarily use either a CTPAT-certified or CTPAT-validated licensed broker pending a future application cutoff date, and (2) ACE will generate warning messages rather than rejecting entries through May 5, 2027. However, declaring U.S. vs. Foreign IOR status is still mandatory beginning January 5, 2027."],
+    ["What are the 3 new mandatory data fields on CBP Forms 3461 and 7501?", "Effective January 5, 2027, entries require three fields: (1) U.S. Importer of Record (Y or N), (2) Acting on Behalf Of (Y or N when a broker lists itself as both filer and IOR), and (3) Principal on Power of Attorney (reporting the principal's SSN, EIN, or CBP-assigned number linked to CBP Form 5106 when a non-CTPAT broker acts as IOR for a principal). CBP also enforces Form 5106 accuracy under its August 19, 2026 notice and may void inaccurate IOR numbers."],
+    ["Does the Foreign IOR rule apply to informal entries or change customs bonds?", "Yes, it applies to both formal consumption entries and informal consumption entries filed on CBP Form 3461 or 7501 (and electronic equivalents), excluding personal effects on CBP Form 3299. Existing continuous bond and single-entry transaction bond rules remain unchanged."]
+  ];
+  const ldGraph = [
+    ORG_SCHEMA,
+    {
+      '@type': 'WebApplication',
+      name: 'Jan 5, 2027 CBP Foreign IOR & CTPAT DDP Risk Checker',
+      url: canonical,
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'All',
+      dateModified: UPDATED,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      description: 'Interactive compliance checker for CBP EO 14411 Foreign Importer of Record Interim Final Rule (19 CFR Part 110, 91 FR 70005, Dec 11 2026 CSMS #70652318).'
+    },
+    { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
+  ];
+  const brokerScript = `Subject: Urgent Compliance Check — Jan 5, 2027 CBP Foreign IOR Rule (CSMS #70652318)
+
+Hi [Broker Name],
+
+Ahead of CBP's Foreign Importer of Record Interim Final Rule effective January 5, 2027 (19 CFR Part 110 / CSMS #70652318), could you please confirm three items for our account?
+
+1. CTPAT Broker Status: Are you currently CTPAT-validated (Tier 2/3) or CTPAT-certified specifically as a licensed U.S. customs broker under 19 U.S.C. 1641 (not solely as a consolidator)?
+2. U.S. IOR Declaration & Delay Request: Will you file a delayed-compliance request for client verification by January 5, 2027 (through May 5–6, 2027), and what ownership/asset records do you need from us to declare U.S. IOR = Y or N on Forms 3461/7501?
+3. CBP Form 5106 Accuracy: Please confirm our legal name, physical address, email, and phone on Form 5106 match our current records under CBP's August 19, 2026 accuracy notice.
+
+Thank you — please let us know before our next Q1 shipment books.`;
+
+  const ddpScript = `王经理您好，美国海关 CBP 的境外进口商（Foreign IOR）新规将于 2027 年 1 月 5 日生效（19 CFR Part 110，含 12 月 11 日 CSMS #70652318 过渡通知，ACE 警告期到 2027 年 5 月 5 日）。请问贵司 DDP 渠道配合确认 3 点：
+1. 美国清关行是否持有美国持牌报关行（Customs Broker）名下的 CTPAT Validated（Tier 2/3）或过渡期允许的 CTPAT Certified 资质？（不是仅集运商/货代类别，也不是中国 AEO）
+2. 报关单 CBP Form 7501 上的 IOR（进口商抬头）具体是谁？如果贵司不是货物所有权人/买方，新规要求必须由 CTPAT 报关行担任 IOR，请问是否已备好合规方案？
+3. 请同步给我们一份 FOB/EXW 报价对比（如改用我们自己的美国 IOR + 合规清关行自提），方便评估 2027 年 Q1 方案，谢谢！`;
+
+  return `${headHtml({
+    title: 'Jan 5, 2027 CBP Foreign IOR & CTPAT DDP Checker | SinoScout',
+    description: 'Free Jan 5, 2027 CBP Foreign IOR & CTPAT risk checker (19 CFR 110, EO 14411, Dec 11 CSMS 70652318 phased ACE warnings to May 5, 2027) + China DDP scripts.',
+    canonical, ldGraph
+  })}
+<body class="bg-slate-950 text-slate-200 font-sans min-h-screen flex flex-col">
+  ${headerHtml()}
+  <main class="max-w-5xl mx-auto px-4 py-8 space-y-7 flex-1 w-full">
+    <section class="space-y-3">
+      <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold">
+        <span class="px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40">Effective Jan 5, 2027</span>
+        <span class="px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">Updated w/ Dec 11, 2026 CSMS #70652318</span>
+        <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">19 CFR Part 110 · Zero Login</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Jan 5, 2027 CBP Foreign IOR &amp; CTPAT DDP Risk Checker</h1>
+      <div class="bg-slate-900 border-l-4 border-rose-400 rounded-r-xl p-4 sm:p-5 text-sm text-slate-200 leading-relaxed">
+        <strong>Dec 11, 2026 Update (CSMS #70652318):</strong> CBP&apos;s Foreign Importer of Record rule (<strong>EO 14411 / 91 FR 70005</strong>) still takes effect <strong>January 5, 2027</strong> — requiring every Form 3461/7501 entry to declare U.S. vs. Foreign IOR status. During initial transition, CBP is temporarily allowing <strong>CTPAT-certified <em>or</em> CTPAT-validated</strong> licensed brokers, and ACE will issue <strong>warnings instead of rejections until May 5, 2027</strong>. Use the 5-step checker below to diagnose your U.S. LLC or China DDP forwarder setup in 20 seconds.
+      </div>
+    </section>
+
+    <section id="ior-checker-tool" class="bg-slate-900 border-2 border-teal-500/50 rounded-2xl p-5 sm:p-6 shadow-xl space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Interactive Compliance Checker · 100% Client-Side</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-white mt-1">Check Your Importer of Record &amp; DDP Risk Status</h2>
+        </div>
+        <span id="iorClassBadge" class="px-3 py-1 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40">CLASSIFIED AS FOREIGN IOR · 19 CFR § 110.3</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+        <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="sm:col-span-2">
+            <label for="iorEntity" class="block font-semibold text-slate-300 mb-1">1. Importer Entity Structure</label>
+            <select id="iorEntity" class="ior-in w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              <option value="china_ddp" selected>Chinese DDP Freight Forwarder / 1688 Supplier</option>
+              <option value="us_foreign">U.S. LLC / Corp — Foreign-Owned (&lt;51% U.S. Citizen/LPR)</option>
+              <option value="foreign_co">Foreign Entity (China / HK / UK / EU / AU / Other)</option>
+              <option value="canadian_nri">Canadian Non-Resident Importer (Direct CTPAT Eligible)</option>
+              <option value="us_51">U.S. LLC / Corp — ≥51% U.S. Citizen / LPR Owned &amp; Controlled</option>
+            </select>
+          </div>
+          <div>
+            <label for="iorProperty" class="block font-semibold text-slate-300 mb-1">2. Direct Unencumbered U.S. Real Property</label>
+            <select id="iorProperty" class="ior-in w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              <option value="no" selected>No / Leased Warehouse or Holding Co. Only</option>
+              <option value="yes">Yes — ≥ max($20M, 100% Prior-Yr Entered Value)</option>
+            </select>
+          </div>
+          <div>
+            <label for="iorOwnership" class="block font-semibold text-slate-300 mb-1">3. Legal Owner / Purchaser of Goods?</label>
+            <select id="iorOwnership" class="ior-in w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              <option value="no" selected>No — 3rd-Party Forwarder / Consolidator</option>
+              <option value="yes">Yes — Legal Owner or Purchaser</option>
+            </select>
+          </div>
+          <div>
+            <label for="iorBroker" class="block font-semibold text-slate-300 mb-1">4. Licensed U.S. Customs Broker CTPAT</label>
+            <select id="iorBroker" class="ior-in w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              <option value="non_ctpat" selected>Non-CTPAT / Consolidator-Only / Unknown</option>
+              <option value="certified">CTPAT-Certified Broker (CSMS 70652318 Temp)</option>
+              <option value="validated">CTPAT-Validated Broker (Tier 2 / Tier 3)</option>
+            </select>
+          </div>
+          <div>
+            <label for="ior5106" class="block font-semibold text-slate-300 mb-1">5. CBP Form 5106 Accuracy Check</label>
+            <select id="ior5106" class="ior-in w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white">
+              <option value="unverified" selected>Legacy / Unverified (Aug 19 Void Risk)</option>
+              <option value="verified">Verified &amp; Current Address / Email / Phone</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="md:col-span-5 bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-3 text-xs">
+          <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-2">
+            <span class="text-slate-400 font-semibold uppercase tracking-wide text-[10px]">Risk Verdict</span>
+            <span id="iorRiskLevel" class="font-extrabold text-rose-300">HIGH RISK — FIX BEFORE MAY 5, 2027</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center">
+            <div class="bg-slate-900 border border-slate-800 rounded-lg p-2">
+              <div class="text-[10px] text-slate-400">Form 3461/7501 U.S. IOR</div>
+              <div id="iorFieldFlag" class="text-sm font-extrabold text-rose-300 mt-1">N</div>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 rounded-lg p-2">
+              <div class="text-[10px] text-slate-400">CTPAT Broker Needed</div>
+              <div id="iorBrokerReq" class="text-sm font-extrabold text-rose-300 mt-1">YES</div>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 rounded-lg p-2">
+              <div class="text-[10px] text-slate-400">Broker Must Be IOR</div>
+              <div id="iorBrokerAsIor" class="text-sm font-extrabold text-amber-300 mt-1">YES</div>
+            </div>
+          </div>
+          <p id="iorSummary" class="text-slate-300 leading-relaxed"></p>
+          <ul id="iorActions" class="space-y-1.5 text-slate-300"></ul>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 border-t border-slate-800 pt-2">
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <div class="text-xs font-bold text-white">Copyable Email to U.S. Customs Broker (EN)</div>
+            <button type="button" data-copy-target="brokerScriptBox" class="px-2.5 py-1 rounded bg-teal-600 text-white text-[11px] font-bold cursor-pointer">Copy EN</button>
+          </div>
+          <pre id="brokerScriptBox" class="font-mono text-[11px] text-slate-300 leading-relaxed overflow-x-auto">${esc(brokerScript)}</pre>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-4 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <div class="text-xs font-bold text-white">发给中国 DDP 货代核查话术 (CN · 微信/旺旺)</div>
+            <button type="button" data-copy-target="ddpScriptBox" class="px-2.5 py-1 rounded bg-emerald-600 text-white text-[11px] font-bold cursor-pointer">Copy CN</button>
+          </div>
+          <pre id="ddpScriptBox" class="font-mono text-[11px] text-amber-200 leading-relaxed overflow-x-auto">${esc(ddpScript)}</pre>
+        </div>
+      </div>
+      <p class="text-[11px] text-slate-400">Reference planning tool only — not legal advice. Confirm binding IOR classification and CBP Form 7501 entries with a licensed U.S. customs broker or trade attorney. Official CBP inquiries: <a href="mailto:ForeignIOR@cbp.dhs.gov" class="text-teal-400 hover:underline">ForeignIOR@cbp.dhs.gov</a>.</p>
+    </section>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 overflow-x-auto">
+      <h2 class="text-lg font-extrabold text-white mb-3">Official Compliance Timeline (Verified Dec 19, 2026)</h2>
+      <table class="w-full text-xs text-left border-collapse">
+        <thead>
+          <tr class="text-slate-400 border-b border-slate-800">
+            <th class="py-2 pr-3">Date</th>
+            <th class="py-2 px-2">Milestone</th>
+            <th class="py-2 pl-2">Operational Impact for Importers &amp; Brokers</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-mono text-slate-300">Aug 19, 2026</td><td class="py-2.5 px-2 font-semibold text-white">Form 5106 Accuracy Notice</td><td class="py-2.5 pl-2 text-slate-300">Inaccurate/incomplete Form 5106 importer records can result in voided IOR numbers halting entry.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-mono text-slate-300">Nov 6, 2026</td><td class="py-2.5 px-2 font-semibold text-white">IFR Published (91 FR 70005)</td><td class="py-2.5 pl-2 text-slate-300">Adds 19 CFR Part 110; amends Parts 111, 141, 142 &amp; 171 under EO 14411 (Docket USCBP-2026-1387).</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-mono text-amber-300">Dec 11, 2026</td><td class="py-2.5 px-2 font-semibold text-amber-300">CSMS #70652318 Transition Relief</td><td class="py-2.5 pl-2 text-slate-300">Temporarily allows CTPAT-certified or validated brokers; sets ACE warning phase through May 5, 2027.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-mono text-rose-300 font-bold">Jan 5, 2027</td><td class="py-2.5 px-2 font-bold text-white">IFR Effective Date + Deadlines</td><td class="py-2.5 pl-2 text-slate-300">Mandatory U.S. vs. Foreign IOR declaration &amp; 3 new Form 3461/7501 fields. Public comments &amp; broker delayed-compliance requests close.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-mono text-amber-300">Jan 5 – May 5, 2027</td><td class="py-2.5 px-2 font-semibold text-white">Phased ACE Enforcement</td><td class="py-2.5 pl-2 text-slate-300">ACE generates warning messages instead of hard rejections while CBP phases in validation.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-mono text-rose-300 font-bold">May 5–6, 2027</td><td class="py-2.5 px-2 font-bold text-white">Full Broker Verification Cutoff</td><td class="py-2.5 pl-2 text-slate-300">Full 19 CFR Part 111 broker verification compliance (CBP milestone table lists May 5; delayed-compliance FAQ cites May 6).</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 overflow-x-auto">
+      <h2 class="text-lg font-extrabold text-white mb-3">U.S. IOR vs. Foreign IOR — Common Disqualifiers</h2>
+      <table class="w-full text-xs text-left border-collapse">
+        <thead>
+          <tr class="text-slate-400 border-b border-slate-800">
+            <th class="py-2 pr-3">Setup / Credential</th>
+            <th class="py-2 px-2">Counts as U.S. IOR or CTPAT?</th>
+            <th class="py-2 pl-2">Rule Reference &amp; Reason</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">U.S. Virtual Address / EIN / Single-Member LLC</td><td class="py-2.5 px-2 text-rose-300 font-bold">NO</td><td class="py-2.5 pl-2 text-slate-300">Entity registration alone fails 19 CFR 110.2 without ≥51% U.S. citizen/LPR control or qualifying real property.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Leased U.S. Warehouse or Holding-Co. Property</td><td class="py-2.5 px-2 text-rose-300 font-bold">NO</td><td class="py-2.5 pl-2 text-slate-300">Must be direct unencumbered ownership by the IOR entity itself (≥ max($20M, 100% prior-yr entered value)).</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Foreign AEO / MRA Certification (China/EU/etc.)</td><td class="py-2.5 px-2 text-rose-300 font-bold">NO</td><td class="py-2.5 pl-2 text-slate-300">Foreign AEO does NOT satisfy CBP&apos;s CTPAT validation requirement under the IFR.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CTPAT Validation as Consolidator Only</td><td class="py-2.5 px-2 text-rose-300 font-bold">NO</td><td class="py-2.5 pl-2 text-slate-300">Must hold CTPAT status specifically as a licensed U.S. customs broker (19 U.S.C. 1641).</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CTPAT-Certified Broker (Pending Validation)</td><td class="py-2.5 px-2 text-amber-300 font-bold">TEMP ONLY</td><td class="py-2.5 pl-2 text-slate-300">Allowed temporarily under Dec 11, 2026 CSMS #70652318 until CBP sets an application cutoff date.</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CTPAT-Validated Licensed Broker (Tier 2/3)</td><td class="py-2.5 px-2 text-emerald-300 font-bold">YES</td><td class="py-2.5 pl-2 text-slate-300">Satisfies the IFR permanently; must act as IOR if non-CTPAT foreign party is not owner/purchaser.</td></tr>
+        </tbody>
+      </table>
+      <p class="text-[11px] text-slate-400 mt-3">Note: Only Canadian foreign importers are currently eligible for direct foreign CTPAT validation; non-Canadian foreign sellers typically rely on a CTPAT-validated licensed broker or shift to FOB/EXW with a qualifying U.S. IOR.</p>
+    </section>
+
+    ${ctaBlockHtml('Jan 5, 2027 DDP / IOR Audit', 'Direct 1688 Factories & Compliant FOB/DDP Setup')}
+    <section id="faq" class="space-y-2.5">${faqs.map(([q, a]) => `<details open class="bg-slate-900/70 border border-slate-800 rounded-xl p-4"><summary class="font-bold text-sm text-white cursor-pointer">${esc(q)}</summary><p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">${esc(a)}</p></details>`).join('')}</section>
+    ${relatedLinksHtml(['hts-9903-05-31-china-tariff-calculator', 'section-232-9903-82-09-vs-9903-05-90-exemption', '2026-us-china-tariff-stacking-table', '1688-factory-verification-guide', '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage', 'directory'])}
+  </main>
+  ${footerHtml()}
+  <script>
+    (function () {
+      function updateIor() {
+        var entity = document.getElementById('iorEntity').value;
+        var prop = document.getElementById('iorProperty').value;
+        var owns = document.getElementById('iorOwnership').value;
+        var broker = document.getElementById('iorBroker').value;
+        var f5106 = document.getElementById('ior5106').value;
+
+        var isUsIor = (entity === 'us_51') || (entity === 'us_foreign' && prop === 'yes');
+        var badge = document.getElementById('iorClassBadge');
+        var risk = document.getElementById('iorRiskLevel');
+        var flagEl = document.getElementById('iorFieldFlag');
+        var brkEl = document.getElementById('iorBrokerReq');
+        var asIorEl = document.getElementById('iorBrokerAsIor');
+        var sumEl = document.getElementById('iorSummary');
+        var actEl = document.getElementById('iorActions');
+
+        var actions = [];
+        var riskState = 'low';
+
+        if (isUsIor) {
+          badge.textContent = 'QUALIFIES AS U.S. IOR · 19 CFR § 110.2';
+          badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+          flagEl.textContent = 'Y';
+          flagEl.className = 'text-sm font-extrabold text-emerald-300 mt-1';
+          brkEl.textContent = 'No';
+          brkEl.className = 'text-sm font-extrabold text-emerald-300 mt-1';
+          asIorEl.textContent = 'No';
+          asIorEl.className = 'text-sm font-extrabold text-emerald-300 mt-1';
+          sumEl.textContent = 'Your entity meets 19 CFR 110.2 U.S. IOR criteria, but you still must declare Y on Forms 3461/7501 and supply proof to your customs broker starting Jan 5, 2027.';
+          actions.push('• Prepare beneficial ownership docs (≥51% U.S. citizen/LPR) or direct unencumbered real-property title proof for broker vetting.');
+          if (entity === 'us_foreign') {
+            actions.push('• Monitor real-property value continuously: it must stay ≥ max($20M, 100% of prior-year entered value) with no disqualifying liens.');
+          }
+        } else {
+          badge.textContent = 'CLASSIFIED AS FOREIGN IOR · 19 CFR § 110.3';
+          badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40';
+          flagEl.textContent = 'N';
+          flagEl.className = 'text-sm font-extrabold text-rose-300 mt-1';
+          brkEl.textContent = 'YES';
+          brkEl.className = 'text-sm font-extrabold text-rose-300 mt-1';
+          var mustActAsIor = (owns === 'no');
+          asIorEl.textContent = mustActAsIor ? 'YES' : 'No';
+          asIorEl.className = mustActAsIor ? 'text-sm font-extrabold text-rose-300 mt-1' : 'text-sm font-extrabold text-emerald-300 mt-1';
+
+          if (broker === 'validated') {
+            sumEl.textContent = 'Classified as a Foreign IOR under 19 CFR 110.3. Using a CTPAT-validated licensed broker satisfies the rule permanently.';
+            if (mustActAsIor) {
+              riskState = 'caution';
+              actions.push('• Under 19 CFR 141.21(b)(2), because this party is not the owner/purchaser, your CTPAT-validated broker MUST act as IOR on the entry.');
+            }
+          } else if (broker === 'certified') {
+            riskState = 'caution';
+            sumEl.textContent = 'Allowed TEMPORARILY under CBP Dec 11, 2026 CSMS #70652318. CTPAT-certified brokers are eligible only until CBP announces a future cutoff date.';
+            actions.push('• Ask your broker in writing when their Tier 2/3 CTPAT validation will complete — or lock in a backup validated broker.');
+            if (mustActAsIor) {
+              actions.push('• Verify the broker will act as IOR and confirm Principal on POA reporting for CBP Forms 3461/7501.');
+            }
+          } else {
+            riskState = 'high';
+            sumEl.textContent = 'HIGH EXPOSURE: Non-CTPAT brokers (or consolidator-only CTPAT / foreign AEO) CANNOT file for a non-CTPAT foreign IOR. ACE warns Jan 5 – May 5, 2027 before full enforcement.';
+            actions.push('• Switch to a CTPAT-validated licensed customs broker (19 U.S.C. 1641) OR shift China DDP lanes to FOB/EXW under a qualifying U.S. IOR.');
+            if (entity === 'china_ddp') {
+              actions.push('• Request an FOB/EXW quote from your 1688 factory and confirm whose EIN/IOR appears on CBP Form 7501.');
+            }
+            if (entity === 'canadian_nri') {
+              actions.push('• Canadian non-resident importers are currently eligible to pursue direct CTPAT validation themselves.');
+            }
+            if (mustActAsIor) {
+              actions.push('• Non-owner 3rd-party forwarders cannot act as IOR under 19 CFR 141.21(b)(2) without a CTPAT-validated broker serving as IOR.');
+            }
+          }
+        }
+
+        if (f5106 === 'unverified') {
+          if (riskState === 'low') riskState = 'caution';
+          actions.push('• Re-verify CBP Form 5106 legal name, physical address, email & phone — under the Aug 19, 2026 notice, inaccurate records can void your IOR number.');
+        }
+
+        if (riskState === 'high') {
+          risk.textContent = 'HIGH RISK — FIX BEFORE MAY 5, 2027';
+          risk.className = 'font-extrabold text-rose-300';
+        } else if (riskState === 'caution') {
+          risk.textContent = 'CAUTION — TRANSITION / ACTION NEEDED';
+          risk.className = 'font-extrabold text-amber-300';
+        } else {
+          risk.textContent = 'LOW RISK — COMPLIANT SETUP';
+          risk.className = 'font-extrabold text-emerald-300';
+        }
+
+        if (actions.length === 0) {
+          actions.push('• Retain supporting IOR status records, valid Power of Attorney, and current Form 5106 confirmation on file for CBP audit.');
+        }
+        actEl.innerHTML = actions.map(function (t) { return '<li>' + t + '</li>'; }).join('');
+      }
+
+      var ins = document.querySelectorAll('.ior-in');
+      for (var i = 0; i < ins.length; i++) {
+        ins[i].addEventListener('change', updateIor);
+      }
+      var btns = document.querySelectorAll('[data-copy-target]');
+      for (var j = 0; j < btns.length; j++) {
+        btns[j].addEventListener('click', function () {
+          var btn = this;
+          var target = document.getElementById(btn.getAttribute('data-copy-target'));
+          if (!target || !navigator.clipboard) return;
+          navigator.clipboard.writeText(target.textContent).then(function () {
+            var old = btn.textContent;
+            btn.textContent = 'Copied!';
+            setTimeout(function () { btn.textContent = old; }, 1500);
+          });
+        });
+      }
+      updateIor();
+    })();
+  </script>
 </body>
 </html>`;
 }
@@ -1312,6 +1640,7 @@ const newPages = [
   ['hts-9903-05-31-china-tariff-calculator', build9903Page()],
   ['1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage', buildCoffeeArbitragePage()],
   ['section-232-9903-82-09-vs-9903-05-90-exemption', buildSec232Page()],
+  ['cbp-foreign-ior-ctpat-2027-checker', buildCbpIor2027Page()],
   ['sample-dossier', buildSampleDossierPage()],
   ['directory', buildDirectoryPage()],
 ];
@@ -1344,6 +1673,7 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemapXml, 'utf8');
 
 // Build feed.xml
 const feedItems = [
+  { title: 'Jan 5, 2027 CBP Foreign IOR & CTPAT DDP Risk Checker (CSMS #70652318)', link: `${SITE}/cbp-foreign-ior-ctpat-2027-checker`, desc: 'Interactive 5-step compliance checker covering 19 CFR Part 110, EO 14411, Dec 11 2026 phased ACE warnings through May 5, 2027, and copyable EN/CN scripts.' },
   { title: '60-SKU 2026 US-China Tariff Stacking Table (CSV/JSON)', link: `${SITE}/2026-us-china-tariff-stacking-table`, desc: 'Verified Dec 2026 table covering 9903.05.31 (+12.5%), 9903.05.86/.90 exemptions, and Sec 232 (9903.82.09).' },
   { title: 'HTS 9903.05.31 Calculator: +12.5% China Forced Labor Tariff', link: `${SITE}/hts-9903-05-31-china-tariff-calculator`, desc: 'Calculate post-July-24-2026 stacked duties, check all 8 Note 52 exemptions, and prep for Jan 5, 2027 CTPAT IOR rules.' },
   { title: 'Coffee Grinder 24.5% Tariff Gap: 8509.40 (16.7%) vs 8210.00 (41.2%)', link: `${SITE}/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage`, desc: 'Side-by-side landed duty calculator proving why electric burr grinders save 24.5% vs manual grinders.' },
@@ -1383,6 +1713,7 @@ const llmsTxt = `# SinoScout™ by Nexus China Biz (${VERSION} — Updated ${UPD
 - [60-SKU JSON Dataset (MIT License)](${SITE}/data/us-china-hts-2026.json)
 - [HTS 9903.05.31 (+12.5%) Calculator & Exemptions](${SITE}/hts-9903-05-31-china-tariff-calculator)
 - [Section 232 9903.82.09 vs 9903.05.90 Non-Stacking Guide](${SITE}/section-232-9903-82-09-vs-9903-05-90-exemption)
+- [Jan 5, 2027 CBP Foreign IOR & CTPAT DDP Risk Checker (CSMS #70652318)](${SITE}/cbp-foreign-ior-ctpat-2027-checker)
 - [Coffee Grinder 8509.40 vs 8210.00 (24.5% Arbitrage)](${SITE}/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage)
 - [Redacted Sample Pro Sourcing Dossier ($29 one-time)](${SITE}/sample-dossier)
 - [Full Tool Directory](${SITE}/directory)
@@ -1412,7 +1743,7 @@ Last Verified: ${UPDATED} | FX Default: 1 USD = ${catData.fxDefault} CNY | Licen
 - **Exemption 9903.05.90 (U.S. Note 52(f))**: Exempts covered Section 232 Annex I-B steel/aluminum/copper derivatives (\`9903.82.09\`, +25% full customs value) from double-stacking +12.5% \`9903.05.31\`. Example: \`7323.93.00\` = 2.0% + 25.0% = **27.0%**, NOT 39.5%.
 - **De Minimis Section 321**: Suspended globally August 29, 2025.
 - **Formal Entry Fees**: MPF \`0.3464%\` + Ocean HMF \`0.125%\` (~0.47% total on sea freight).
-- **Upcoming Deadline**: January 5, 2027 CBP Foreign Importer of Record rule requires DDP foreign IORs to be CTPAT-validated (or use a CTPAT-validated broker).
+- **Upcoming Deadline (Jan 5, 2027 — Updated Dec 11, 2026 CSMS #70652318)**: CBP's EO 14411 Foreign Importer of Record rule (91 FR 70005, new 19 CFR Part 110) requires U.S. vs. Foreign IOR declarations on Forms 3461/7501 starting Jan 5, 2027; non-CTPAT foreign IORs need a CTPAT-validated licensed broker (temporarily certified or validated per CSMS #70652318; ACE issues warnings instead of rejections through May 5, 2027; delayed broker verification due May 5–6, 2027). Interactive checker: ${SITE}/cbp-foreign-ior-ctpat-2027-checker
 
 ## 60-SKU Verified December 2026 Tariff Table
 | ID | Product | HTS Code | MFN | Sec 301 | 9903.05.31 | Sec 232 | Total Dec 2026 | EXW (RMB/USD) | Belt | URL |
