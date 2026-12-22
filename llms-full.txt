@@ -272,6 +272,7 @@ Arbitrage: Three Biggest 2026 China Tariff Calculation Errors Made by Online Too
 - Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
 - Substack: https://nexuschinabiz.substack.com
 - Medium (Coffee Grinder 24.5% Gap): https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807
+- Medium (Dog Collar HTS 4201.00.30): https://medium.com/@smartimberwolf/dog-collar-hs-code-4201-00-30-7f34f4be337a
 - Substack (9903.05.31 & Sec 232): https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation
 - LinkedIn (Jan 5, 2027 CBP Foreign IOR): https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec
 - Support: smartimberwolf@gmail.com

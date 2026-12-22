@@ -276,6 +276,12 @@ function renderCategoryPage(p) {
       operatingSystem: 'All',
       dateModified: UPDATED,
       publisher: { '@id': `${SITE}/#organization` },
+      ...(p.slug === '1688-pet-products-dog-collar-hts-4201-tariff-calculator' ? {
+        sameAs: [
+          'https://medium.com/@smartimberwolf/dog-collar-hs-code-4201-00-30-7f34f4be337a',
+          'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset/blob/main/docs/dog-collar-hts-4201-00-30-tariff-and-1688-sourcing.md'
+        ]
+      } : {}),
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free interactive Dec 2026 US-China HTS tariff & 1688 landed cost calculator' }
     },
     {
@@ -1727,6 +1733,7 @@ ${pages.map(p => `- [${p.productName} (HTS ${p.hts} · ${p.activeTotalPct}% · E
 
 ## Published External Research & Syndication
 - [Medium: Electric vs. Manual Coffee Grinders (24.5% US Tariff Gap)](https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807)
+- [Medium: Dog Collar HS Code (4201.00.30) in 2026 (22.4% Duty & 1688 Pingyang Guide)](https://medium.com/@smartimberwolf/dog-collar-hs-code-4201-00-30-7f34f4be337a)
 - [Substack: The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026](https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation)
 - [LinkedIn: January 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec)
 
@@ -1782,6 +1789,7 @@ Arbitrage: ${p.tariffArbitrage.headline} — ${p.tariffArbitrage.body}
 - Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
 - Substack: https://nexuschinabiz.substack.com
 - Medium (Coffee Grinder 24.5% Gap): https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807
+- Medium (Dog Collar HTS 4201.00.30): https://medium.com/@smartimberwolf/dog-collar-hs-code-4201-00-30-7f34f4be337a
 - Substack (9903.05.31 & Sec 232): https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation
 - LinkedIn (Jan 5, 2027 CBP Foreign IOR): https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec
 - Support: ${SUPPORT_EMAIL}
