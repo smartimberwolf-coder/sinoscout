@@ -1083,6 +1083,7 @@ function buildCbpIor2027Page() {
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       sameAs: [
         'https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec',
+        'https://medium.com/@smartimberwolf/january-5-2027-cbp-foreign-importer-of-record-ctpat-rule-what-changes-for-foreign-owned-u-s-407dcc97ea47',
         'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset/blob/main/docs/cbp-foreign-ior-ctpat-jan-5-2027-guide.md'
       ],
       description: 'Interactive compliance checker for CBP EO 14411 Foreign Importer of Record Interim Final Rule (19 CFR Part 110, 91 FR 70005, Dec 11 2026 CSMS #70652318).'
@@ -1734,6 +1735,7 @@ ${pages.map(p => `- [${p.productName} (HTS ${p.hts} · ${p.activeTotalPct}% · E
 ## Published External Research & Syndication
 - [Medium: Electric vs. Manual Coffee Grinders (24.5% US Tariff Gap)](https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807)
 - [Medium: Dog Collar HS Code (4201.00.30) in 2026 (22.4% Duty & 1688 Pingyang Guide)](https://medium.com/@smartimberwolf/dog-collar-hs-code-4201-00-30-7f34f4be337a)
+- [Medium: Jan 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://medium.com/@smartimberwolf/january-5-2027-cbp-foreign-importer-of-record-ctpat-rule-what-changes-for-foreign-owned-u-s-407dcc97ea47)
 - [Substack: The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026](https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation)
 - [LinkedIn: January 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec)
 
@@ -1790,6 +1792,7 @@ Arbitrage: ${p.tariffArbitrage.headline} — ${p.tariffArbitrage.body}
 - Substack: https://nexuschinabiz.substack.com
 - Medium (Coffee Grinder 24.5% Gap): https://medium.com/@smartimberwolf/electric-vs-manual-coffee-grinders-in-2026-the-24-5-us-tariff-gap-most-importers-miss-89147d3db807
 - Medium (Dog Collar HTS 4201.00.30): https://medium.com/@smartimberwolf/dog-collar-hs-code-4201-00-30-7f34f4be337a
+- Medium (Jan 5, 2027 CBP Foreign IOR): https://medium.com/@smartimberwolf/january-5-2027-cbp-foreign-importer-of-record-ctpat-rule-what-changes-for-foreign-owned-u-s-407dcc97ea47
 - Substack (9903.05.31 & Sec 232): https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation
 - LinkedIn (Jan 5, 2027 CBP Foreign IOR): https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec
 - Support: ${SUPPORT_EMAIL}
