@@ -1008,7 +1008,20 @@ function buildSec232Page() {
   ];
   const ldGraph = [
     ORG_SCHEMA,
-    { '@type': 'WebApplication', name: '9903.05.90 Exemption & Section 232 (9903.82.09) Savings Calculator', url: canonical, applicationCategory: 'BusinessApplication', operatingSystem: 'All', dateModified: UPDATED, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+    {
+      '@type': 'WebApplication',
+      name: '9903.05.90 Exemption & Section 232 (9903.82.09) Savings Calculator',
+      url: canonical,
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'All',
+      dateModified: UPDATED,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      sameAs: [
+        'https://www.linkedin.com/pulse/section-232-99038209-vs-99030590-2027-stop-overpaying-kevin-zhang-wm4xc',
+        'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset/blob/main/docs/section-232-9903-82-09-vs-9903-05-90-guide.md',
+        'https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation'
+      ]
+    },
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   ];
   return `${headHtml({
@@ -1842,6 +1855,7 @@ ${pages.map(p => `- [${p.productName} (HTS ${p.hts} · ${p.activeTotalPct}% · E
 - [Substack: The 3 Biggest US-China Tariff Calculation Mistakes After July 24, 2026](https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation)
 - [Substack: January 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://nexuschinabiz.substack.com/p/january-5-2027-cbp-foreign-importer)
 - [LinkedIn: January 5, 2027 CBP Foreign Importer of Record & CTPAT Rule](https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec)
+- [LinkedIn: Section 232 (9903.82.09) vs. 9903.05.90 in 2027 — Stop Overpaying 12.5%](https://www.linkedin.com/pulse/section-232-99038209-vs-99030590-2027-stop-overpaying-kevin-zhang-wm4xc)
 
 ## Contact & Entity Identity
 - Brand: SinoScout™ by Nexus China Biz (NOT affiliated with sinoscout.com)
@@ -1900,6 +1914,7 @@ Arbitrage: ${p.tariffArbitrage.headline} — ${p.tariffArbitrage.body}
 - Substack (9903.05.31 & Sec 232): https://nexuschinabiz.substack.com/p/the-3-biggest-us-china-tariff-calculation
 - Substack (Jan 5, 2027 CBP Foreign IOR): https://nexuschinabiz.substack.com/p/january-5-2027-cbp-foreign-importer
 - LinkedIn (Jan 5, 2027 CBP Foreign IOR): https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec
+- LinkedIn (Sec 232 9903.82.09 vs 9903.05.90): https://www.linkedin.com/pulse/section-232-99038209-vs-99030590-2027-stop-overpaying-kevin-zhang-wm4xc
 - Support: ${SUPPORT_EMAIL}
 `;
 fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), llmsFull, 'utf8');
