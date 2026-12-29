@@ -16,12 +16,14 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 const SITE = 'https://www.nexuschinabiz.com';
-const CREEM_CHECKOUT = 'https://www.creem.io/payment/prod_5NMSi2soem8Hs8hz60ce25';
+const CREEM_AUDIT_49 = 'https://www.creem.io/product/prod_1tyRYQGhwdA6VrgZtfXJ8Q';
+const CREEM_SOURCING_199 = 'https://www.creem.io/product/prod_7hPzBGiMJaNrqLYlIYyfh8';
 const CREEM_STORE = 'https://creem.io/stores/sinoscout';
-const SUPPORT_EMAIL = 'smartimberwolf@gmail.com';
+const SUPPORT_EMAIL = 'kevin@nexuschinabiz.com';
+const FOUNDER_LINKEDIN = 'https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec';
 const OG_IMAGE = `${SITE}/og-cover.png`;
 const UPDATED = '2026-12-29';
-const RSS_DATE = 'Tue, 29 Dec 2026 02:30:00 GMT';
+const RSS_DATE = 'Tue, 29 Dec 2026 05:30:00 GMT';
 const VERSION = 'V4.0';
 
 const catData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
@@ -39,7 +41,13 @@ const ORG_SCHEMA = {
   url: `${SITE}/`,
   logo: `${SITE}/logo-512.png`,
   email: SUPPORT_EMAIL,
+  founder: {
+    '@type': 'Person',
+    name: 'Kevin Zhang',
+    url: FOUNDER_LINKEDIN
+  },
   sameAs: [
+    'https://github.com/smartimberwolf-coder',
     'https://github.com/smartimberwolf-coder/sinoscout',
     'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset',
     'https://medium.com/@smartimberwolf',
@@ -106,7 +114,7 @@ function headerHtml() {
         <a href="/1688-factory-verification-guide" class="hover:text-teal-300 transition">Factory Verifier</a>
         <a href="/sample-dossier" class="hover:text-teal-300 transition">Sample Dossier</a>
       </nav>
-      <a href="${CREEM_CHECKOUT}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-teal-600 text-xs font-bold text-white shadow hover:opacity-95 transition shrink-0">Order $29 Dossier →</a>
+      <a href="/#free-factory-check" class="px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-teal-600 text-xs font-bold text-white shadow hover:opacity-95 transition shrink-0">Free 1688 Check →</a>
     </div>
   </header>`;
 }
@@ -114,7 +122,7 @@ function headerHtml() {
 function footerHtml() {
   return `<footer class="border-t border-slate-800 bg-slate-950/90 mt-14">
     <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-      <div>© 2026 SinoScout™ ${VERSION} (Operated by Nexus China Biz · nexuschinabiz.com) · Support: <a href="mailto:${SUPPORT_EMAIL}" class="text-teal-400 hover:underline">${SUPPORT_EMAIL}</a></div>
+      <div>© 2026–2027 SinoScout™ ${VERSION} (Operated by Nexus China Biz · nexuschinabiz.com) · Contact: <a href="mailto:${SUPPORT_EMAIL}" class="text-teal-400 hover:underline">${SUPPORT_EMAIL}</a></div>
       <div class="flex flex-wrap items-center justify-center gap-4">
         <a href="/" class="hover:text-white">Main Engine</a>
         <a href="/directory" class="hover:text-white">All Tools</a>
@@ -129,16 +137,22 @@ function footerHtml() {
 }
 
 function ctaBlockHtml(htsLabel, beltText) {
-  return `<section class="bg-gradient-to-br from-slate-900 to-slate-900/70 border border-teal-500/40 rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
+  return `<section id="human-sourcing" class="bg-gradient-to-br from-slate-900 to-slate-900/70 border border-teal-500/40 rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
     <div class="space-y-1.5 max-w-2xl">
-      <div class="text-[11px] font-bold uppercase tracking-wider text-teal-300">24-Hour Verified Factory Audit</div>
-      <h2 class="text-lg sm:text-xl font-extrabold text-white">Want 3 Audited 1688 Direct Factories for This SKU?</h2>
-      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">We check ${esc(beltText)} suppliers directly: 经营范围 license verification, Bull Head / Super Factory audit, 100/500/1,000-unit EXW quotes, and exact ${esc(htsLabel)} Form 7501 tariff sheet within 24 hours. 14-day 100% refund guarantee.</p>
+      <div class="text-[11px] font-bold uppercase tracking-wider text-teal-300">Human-Verified · Kevin Zhang · ${esc(beltText)}</div>
+      <h2 class="text-lg sm:text-xl font-extrabold text-white">Verify a ${esc(htsLabel)} Supplier or Source 3 Direct Plants</h2>
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Remote GSXT license checks &amp; direct Mandarin outreach in ${esc(beltText)} (no on-site travel fees). Start free with 1 link, or order a $49 single audit (24h) / $199 3-factory dossier (48–72h). <a href="${FOUNDER_LINKEDIN}" target="_blank" rel="noopener noreferrer" class="text-teal-400 hover:underline">Kevin Zhang</a> · <a href="mailto:${SUPPORT_EMAIL}" class="text-teal-400 hover:underline">${SUPPORT_EMAIL}</a></p>
     </div>
-    <div class="flex flex-col gap-2.5 w-full md:w-64 shrink-0">
-      <a href="${CREEM_CHECKOUT}" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 text-xs sm:text-sm font-extrabold text-white text-center shadow-lg">Order $29 Sourcing Dossier →</a>
-      <a href="/sample-dossier" class="px-4 py-2 rounded-xl border border-slate-700 bg-slate-950/80 hover:border-teal-500/60 text-xs font-semibold text-teal-300 text-center">Preview Redacted Sample Dossier</a>
-      <a href="${CREEM_STORE}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-center text-slate-400 hover:text-teal-300">Official Storefront · 14-Day Refund ↗</a>
+    <div class="flex flex-col gap-2 w-full md:w-64 shrink-0 text-xs">
+      <a href="/#free-factory-check" class="px-4 py-2 rounded-xl bg-teal-500/15 hover:bg-teal-500/25 border border-teal-500/40 font-extrabold text-teal-300 text-center">Free 1-Link 1688 Check →</a>
+      <div class="grid grid-cols-2 gap-2">
+        <a href="${CREEM_AUDIT_49}" target="_blank" rel="noopener noreferrer" class="py-2 px-2 rounded-lg border border-slate-700 bg-slate-950 hover:border-teal-500/60 font-bold text-slate-200 text-center">$49 Audit →</a>
+        <a href="${CREEM_SOURCING_199}" target="_blank" rel="noopener noreferrer" class="py-2 px-2 rounded-lg bg-gradient-to-r from-emerald-500 to-teal-600 hover:opacity-95 font-extrabold text-white text-center shadow">$199 3-Plant →</a>
+      </div>
+      <div class="flex items-center justify-between text-[11px] text-slate-400 pt-1">
+        <a href="/sample-dossier" class="text-teal-300 hover:underline">Sample Dossier</a>
+        <a href="mailto:${SUPPORT_EMAIL}?subject=On-Site%20Factory%20Visit%20Quote" class="hover:text-white">On-Site $499+ ↗</a>
+      </div>
     </div>
   </section>`;
 }
@@ -176,7 +190,7 @@ const specialMeta = {
   '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage': { slug: '1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage', category: 'Arbitrage', label: 'Coffee Grinder 8509 vs 8210 (24.5% Gap)', sub: '16.7% Electric vs 41.2% Manual' },
   'section-232-9903-82-09-vs-9903-05-90-exemption': { slug: 'section-232-9903-82-09-vs-9903-05-90-exemption', category: 'Sec 232', label: 'Sec 232 9903.82.09 vs 9903.05.90', sub: 'Prevent 12.5% Double-Stacking' },
   'cbp-foreign-ior-ctpat-2027-checker': { slug: 'cbp-foreign-ior-ctpat-2027-checker', category: 'Jan 5 2027 Rule', label: 'CBP Foreign IOR & CTPAT Checker', sub: '19 CFR Part 110 · CSMS 70652318' },
-  'sample-dossier': { slug: 'sample-dossier', category: 'Preview', label: 'Redacted Pro Sourcing Dossier Sample', sub: 'See Exact $29 Deliverable' },
+  'sample-dossier': { slug: 'sample-dossier', category: 'Preview', label: 'Redacted Direct Factory Dossier Sample', sub: 'See Exact $49 / $199 Deliverables' },
   'directory': { slug: 'directory', category: 'Hub', label: 'Full Tool & Category Directory', sub: 'All Calculators & Datasets' }
 };
 
@@ -1511,56 +1525,56 @@ function buildSampleDossierPage() {
   const slug = 'sample-dossier';
   const canonical = `${SITE}/${slug}`;
   const faqs = [
-    ['What is included in the $29 SinoScout Pro Sourcing Dossier?', 'Within 24 hours you receive a custom PDF/HTML dossier covering 3 audited 1688 direct factories (with business license scope proof & industrial belt checks), 100/500/1,000-unit EXW RMB/USD quotes, a verified Dec 2026 USITC HTS duty sheet, compliance checklist, and copyable bilingual WeChat/AliWangWang scripts.'],
-    ['Are the company names on this sample page redacted?', 'Yes—this public sample intentionally redacts final private contact IDs so you can inspect the exact audit structure, license verification fields, and CBP Form 7501 tariff math before ordering.'],
-    ['What if SinoScout cannot find 3 genuine factories for my product?', 'You are protected by our 14-day 100% refund guarantee processed via Creem.io (Merchant of Record). Email smartimberwolf@gmail.com for immediate refund processing.']
+    ['What is included in the $199 3 Verified Direct Factories Dossier?', 'Within 48–72 hours Kevin Zhang delivers a human-verified PDF/HTML dossier covering 3 GSXT-audited 1688 direct factories (trading middlemen filtered out), real Mandarin-negotiated 100/500/1,000-unit EXW quotes, workshop verification proof, a 2027 USITC HTS duty sheet, and direct factory WeChat/1688 contacts (remote outreach, zero on-site travel fees).'],
+    ['What if I only want to verify 1 supplier I already found on 1688 or Alibaba?', 'Choose our $49 Single Factory Truth Audit (24h remote delivery): send us 1 supplier URL or Chinese company name and we audit their official GSXT business license, reach out in Mandarin to confirm workshop capability, and send a Pass / Red Flag PDF verdict.'],
+    ['What if SinoScout cannot find 3 genuine factories for my product?', 'You are protected by our 14-day 100% refund guarantee processed via Creem.io (Merchant of Record). Email kevin@nexuschinabiz.com for immediate refund processing.']
   ];
   const ldGraph = [
     ORG_SCHEMA,
-    { '@type': 'WebPage', name: 'Sample Pro 1688 Sourcing Dossier (Redacted Preview)', url: canonical, dateModified: UPDATED },
+    { '@type': 'WebPage', name: 'Sample 1688 Direct Factory Sourcing Dossier (Redacted Preview)', url: canonical, dateModified: UPDATED },
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   ];
   return `${headHtml({
-    title: 'Sample 1688 Factory Sourcing Dossier (Redacted Preview)',
-    description: 'Preview an exact redacted $29 SinoScout™ Pro Sourcing Dossier: 3 verified 1688 factories, business license checks, MOQ quotes & Dec 2026 HTS sheet.',
+    title: 'Sample 1688 Direct Factory Sourcing Dossier (2027 Preview)',
+    description: 'Preview a redacted SinoScout™ human-verified 1688 sourcing dossier ($199 · 3 direct factories / $49 single audit): GSXT checks, Mandarin EXW quotes & 2027 HTS.',
     canonical, ldGraph
   })}
 <body class="bg-slate-950 text-slate-200 font-sans min-h-screen flex flex-col">
   ${headerHtml()}
   <main class="max-w-5xl mx-auto px-4 py-8 space-y-7 flex-1 w-full">
     <section class="space-y-2">
-      <div class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Redacted Live Preview · Delivered in 24 Hours</div>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Sample Pro Sourcing Dossier: USB-C Ceramic Burr Coffee Grinder</h1>
-      <p class="text-sm text-slate-300">Exact output format delivered for every <strong>$29 one-time order</strong>—zero subscription, 14-day refund guarantee.</p>
+      <div class="text-xs font-bold text-emerald-400 uppercase tracking-wider">Redacted Live Preview · Human-Verified by Kevin Zhang · Remote Mandarin Outreach</div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Sample Direct Factory Dossier: USB-C Ceramic Burr Coffee Grinder</h1>
+      <p class="text-sm text-slate-300">Exact deliverable format for our <strong>$199 3-Factory Sourcing Dossier (48–72h remote)</strong>—or start with a <strong>$49 Single Factory Truth Audit (24h)</strong> or our <a href="/#free-factory-check" class="text-teal-400 hover:underline font-semibold">Free 1-Link 1688 Check</a>.</p>
     </section>
 
     <section class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4">
-      <h2 class="text-lg font-extrabold text-white">1. Audited 1688 Shortlist (3 Direct Manufacturers · Zero Middlemen)</h2>
+      <h2 class="text-lg font-extrabold text-white">1. GSXT-Audited 1688 Shortlist (3 Direct Manufacturers · Zero Middlemen)</h2>
       <div class="overflow-x-auto">
         <table class="w-full text-xs text-left border-collapse">
           <thead>
             <tr class="text-slate-400 border-b border-slate-800">
               <th class="py-2 pr-3">Factory (Redacted ID)</th>
               <th class="py-2 px-2">City Belt</th>
-              <th class="py-2 px-2">License Check (经营范围)</th>
+              <th class="py-2 px-2">GSXT License (经营范围)</th>
               <th class="py-2 px-2">Repurchase</th>
               <th class="py-2 px-2">100 / 500 / 1K EXW</th>
               <th class="py-2 pl-2 text-right">Score</th>
             </tr>
           </thead>
           <tbody>
-            <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-bold text-white">Foshan [REDACTED] Appliance Ltd.<div class="text-[10px] text-teal-400">Super Factory · 6,800 m²</div></td><td class="py-2.5 px-2">Shunde, GD</td><td class="py-2.5 px-2 text-emerald-300">PASS (生产/研发/注塑)</td><td class="py-2.5 px-2">41%</td><td class="py-2.5 px-2 font-mono">¥38 / ¥35 / ¥32</td><td class="py-2.5 pl-2 text-right font-extrabold text-emerald-400">96/100</td></tr>
-            <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-bold text-white">Ningbo Cixi [REDACTED] Tech Co.<div class="text-[10px] text-teal-400">Bull Head · 4,200 m²</div></td><td class="py-2.5 px-2">Cixi, ZJ</td><td class="py-2.5 px-2 text-emerald-300">PASS (制造/加工/模具)</td><td class="py-2.5 px-2">34%</td><td class="py-2.5 px-2 font-mono">¥39 / ¥36 / ¥33.5</td><td class="py-2.5 pl-2 text-right font-extrabold text-emerald-400">91/100</td></tr>
-            <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-bold text-white">Shenzhen [REDACTED] Smart Home<div class="text-[10px] text-amber-300">Hybrid OEM · 2,100 m²</div></td><td class="py-2.5 px-2">Bao'an, GD</td><td class="py-2.5 px-2 text-emerald-300">PASS (生产/装配)</td><td class="py-2.5 px-2">29%</td><td class="py-2.5 px-2 font-mono">¥41 / ¥37 / ¥34</td><td class="py-2.5 pl-2 text-right font-extrabold text-teal-300">84/100</td></tr>
+            <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-bold text-white">Foshan [REDACTED] Appliance Ltd.<div class="text-[10px] text-teal-400">Super Factory · 6,800 m² · Workshop Proof Verified</div></td><td class="py-2.5 px-2">Shunde, GD</td><td class="py-2.5 px-2 text-emerald-300">PASS (生产/研发/注塑)</td><td class="py-2.5 px-2">41%</td><td class="py-2.5 px-2 font-mono">¥38 / ¥35 / ¥32</td><td class="py-2.5 pl-2 text-right font-extrabold text-emerald-400">96/100</td></tr>
+            <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-bold text-white">Ningbo Cixi [REDACTED] Tech Co.<div class="text-[10px] text-teal-400">Bull Head · 4,200 m² · Workshop Proof Verified</div></td><td class="py-2.5 px-2">Cixi, ZJ</td><td class="py-2.5 px-2 text-emerald-300">PASS (制造/加工/模具)</td><td class="py-2.5 px-2">34%</td><td class="py-2.5 px-2 font-mono">¥39 / ¥36 / ¥33.5</td><td class="py-2.5 pl-2 text-right font-extrabold text-emerald-400">91/100</td></tr>
+            <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-bold text-white">Shenzhen [REDACTED] Smart Home<div class="text-[10px] text-amber-300">Hybrid OEM · 2,100 m² · Direct Sales WeChat</div></td><td class="py-2.5 px-2">Bao'an, GD</td><td class="py-2.5 px-2 text-emerald-300">PASS (生产/装配)</td><td class="py-2.5 px-2">29%</td><td class="py-2.5 px-2 font-mono">¥41 / ¥37 / ¥34</td><td class="py-2.5 pl-2 text-right font-extrabold text-teal-300">84/100</td></tr>
           </tbody>
         </table>
       </div>
-      <div class="text-[11px] text-slate-400">Disqualified during audit: 2 Yiwu &amp; 1 Hangzhou trading stores displaying 批发/电子商务 only (+28%–38% markup).</div>
+      <div class="text-[11px] text-slate-400">Disqualified during manual GSXT audit: 2 Yiwu &amp; 1 Hangzhou trading stores displaying 批发/电子商务 only (+28%–38% markup). Paid dossiers include unredacted 1688 URLs, direct Mandarin sales WeChat/phone contacts, and chat/workshop screenshots.</div>
     </section>
 
     <section class="grid grid-cols-1 md:grid-cols-2 gap-5">
       <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2.5 text-xs">
-        <h2 class="text-base font-extrabold text-white">2. Dec 2026 CBP Form 7501 Duty Sheet</h2>
+        <h2 class="text-base font-extrabold text-white">2. Verified 2027 CBP Form 7501 Duty Sheet</h2>
         <div class="flex justify-between py-1 border-b border-slate-800"><span>Recommended HTS Code:</span><strong class="font-mono text-teal-300">8509.40.00</strong></div>
         <div class="flex justify-between py-1 border-b border-slate-800"><span>Column 1 MFN Base:</span><strong>4.2%</strong></div>
         <div class="flex justify-between py-1 border-b border-slate-800"><span>2018 Section 301 List 4B:</span><strong class="text-emerald-300">0.0%</strong></div>
@@ -1568,7 +1582,7 @@ function buildSampleDossierPage() {
         <div class="flex justify-between py-1 font-bold text-white"><span>Total Active Duty (vs. Manual 41.2%):</span><span class="text-emerald-400">16.7% (Saves 24.5%)</span></div>
       </div>
       <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-2.5 text-xs">
-        <h2 class="text-base font-extrabold text-white">3. Bilingual AliWangWang / WeChat Script</h2>
+        <h2 class="text-base font-extrabold text-white">3. Direct Mandarin Outreach &amp; Verification Proof</h2>
         <div class="bg-slate-950 border border-slate-800 rounded-lg p-3 font-mono text-[11px] text-amber-200 leading-relaxed">王经理您好，我们是美国亚马逊精品卖家，计划采购USB-C陶瓷磨芯电动磨豆机（需提供UN38.3、MSDS及FCC Part 15B证书）。想先拿3台测样，达标后首单500台走盐田美森DDP。请报100/500/1000台EXW不含税底价及外箱尺寸毛重，谢谢！</div>
       </div>
     </section>
@@ -1604,8 +1618,8 @@ function buildDirectoryPage() {
     </section>`).join('');
 
   return `${headHtml({
-    title: 'All 2026 US-China Tariff & 1688 Tools Directory | SinoScout',
-    description: 'Browse all 36+ free SinoScout™ tools: 60-SKU 2026 US-China tariff table, 9903.05.31 calculator, Section 232 guide, coffee grinder arbitrage & 1688 verifier.',
+    title: 'All 2027 US-China Tariff & 1688 Tools Directory | SinoScout',
+    description: 'Browse all 36+ free SinoScout™ tools: 60-SKU 2027 US-China tariff table, 9903.05.31 calculator, Section 232 9903.05.90 guide, Jan 5 IOR checker & 1688 verifier.',
     canonical,
     ldGraph: [ORG_SCHEMA, { '@type': 'CollectionPage', name: 'SinoScout™ Full Tool Directory', url: canonical, dateModified: UPDATED }]
   })}
@@ -1613,13 +1627,14 @@ function buildDirectoryPage() {
   ${headerHtml()}
   <main class="max-w-6xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
     <section class="space-y-2">
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">All 2026 US-China Tariff &amp; 1688 Sourcing Tools</h1>
-      <p class="text-sm text-slate-300">Every calculator reflects December 2026 USITC HTS Rev 22, heading 9903.05.31 (+12.5%), 9903.05.86/9903.05.90 exemptions, and Section 232 (9903.82.09).</p>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">All 2027 US-China Tariff &amp; 1688 Sourcing Tools</h1>
+      <p class="text-sm text-slate-300">Every calculator reflects USITC HTS Rev 22, heading 9903.05.31 (+12.5%), 9903.05.86/9903.05.90 exemptions, Section 232 (9903.82.09), and the Jan 5, 2027 CBP Foreign IOR rule.</p>
     </section>
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
       ${Object.values(specialMeta).filter(m => m.slug !== 'directory').map(m => `<a href="/${m.slug}" class="block rounded-xl border border-teal-500/40 bg-teal-500/10 hover:bg-teal-500/15 p-4 transition"><div class="text-[10px] font-bold text-teal-300 uppercase">${esc(m.category)}</div><div class="text-sm font-extrabold text-white mt-1">${esc(m.label)}</div><div class="text-xs text-slate-300 mt-0.5">${esc(m.sub)}</div></a>`).join('')}
     </section>
     ${groupHtml}
+    ${ctaBlockHtml('Any 2027 HTS Code', 'China Tier-1 Industrial Belts')}
   </main>
   ${footerHtml()}
 </body>
@@ -1720,8 +1735,8 @@ function buildLegalPage(type) {
     <section class="space-y-3">
       <h2 class="text-lg font-bold text-white">1. Zero-Login Calculator Privacy</h2>
       <p>Our interactive 1688 factory scorer, 60-SKU dataset viewer, and USITC HTS landed cost calculators run 100% client-side in your browser. We do not require account registration or store your product pricing inputs.</p>
-      <h2 class="text-lg font-bold text-white">2. Payment &amp; Order Data</h2>
-      <p>Checkout transactions for the $29 Pro Sourcing Dossier are processed by Creem.io (Merchant of Record). SinoScout™ never stores credit card numbers. Email addresses provided at checkout are used strictly to deliver your custom sourcing dossier and support via <strong>${SUPPORT_EMAIL}</strong>.</p>
+      <h2 class="text-lg font-bold text-white">2. Payment, Lead Form &amp; Order Data</h2>
+      <p>Checkout transactions for paid remote factory verification ($49 Single Factory Truth Audit and $199 3-Factory Sourcing Dossier) are processed by Creem.io (Merchant of Record). SinoScout™ never stores credit card numbers. Email addresses and supplier links submitted via checkout or our Free 1-Link 1688 Check form are used strictly to deliver your factory audit and support via <strong>${SUPPORT_EMAIL}</strong>.</p>
       <h2 class="text-lg font-bold text-white">3. Analytics</h2>
       <p>We may enable cookie-free aggregate traffic measurement (Cloudflare Web Analytics / Microsoft Clarity) solely to monitor page performance and referral sources without cross-site ad profiling.</p>
     </section>
@@ -1742,12 +1757,12 @@ function buildLegalPage(type) {
     <h1 class="text-2xl font-extrabold text-white">Terms of Service &amp; 14-Day Refund Policy</h1>
     <p class="text-xs text-slate-400">Last Updated: ${UPDATED} · Operated by Nexus China Biz (nexuschinabiz.com) · ${VERSION}</p>
     <section class="space-y-3">
-      <h2 class="text-lg font-bold text-white">1. Service Scope &amp; Digital Deliverables</h2>
-      <p>SinoScout™ (operated by Nexus China Biz · nexuschinabiz.com) provides free interactive cross-border supply chain calculators, MIT-licensed reference datasets, and optional paid digital sourcing intelligence dossiers ($29 USD one-time fee). Each Pro Sourcing Dossier delivers 3 verified 1688 manufacturer profiles, business license scope checks, MOQ pricing tiers, and December 2026 USITC HTS + Chapter 99 tariff estimates within 24 hours.</p>
+      <h2 class="text-lg font-bold text-white">1. Service Scope &amp; Remote Deliverables</h2>
+      <p>SinoScout™ (operated by Nexus China Biz · nexuschinabiz.com) provides free interactive cross-border supply chain calculators, MIT-licensed reference datasets, and optional paid remote factory verification &amp; sourcing dossiers ($49 Single Factory Truth Audit delivered within 24 hours; $199 3 Verified Direct Factories Dossier delivered within 48–72 hours via remote GSXT registry audit and Mandarin outreach—excluding physical on-site factory visits, which are quoted separately starting at $499/day + actual travel expenses).</p>
       <h2 class="text-lg font-bold text-white">2. 14-Day 100% Refund Guarantee</h2>
-      <p>All payments are securely processed via our Merchant of Record, Creem.io. If we cannot locate at least 3 verified Chinese manufacturers matching your submitted specifications within 24–48 hours, or if you are unsatisfied with data accuracy within 14 days, email <strong>${SUPPORT_EMAIL}</strong> for a full 100% refund.</p>
+      <p>All payments are securely processed via our Merchant of Record, Creem.io. If we cannot verify your submitted supplier or locate 3 genuine Chinese manufacturers matching your specifications within the stated turnaround window, or if you are unsatisfied with data accuracy within 14 days, email <strong>${SUPPORT_EMAIL}</strong> for a full 100% refund.</p>
       <h2 class="text-lg font-bold text-white">3. Disclaimer</h2>
-      <p>Tariff calculations reflect published USITC Harmonized Tariff Schedule Rev 22, Section 301 heading 9903.05.31 (effective July 24, 2026), and Section 232 Annex I-B (9903.82.09) for supply-chain planning. Final legal classification rests with U.S. Customs and Border Protection (CBP) and your licensed customs broker.</p>
+      <p>Tariff calculations reflect published USITC Harmonized Tariff Schedule Rev 22, Section 301 heading 9903.05.31 (effective July 24, 2026), Section 232 Annex I-B (9903.82.09), and CBP 19 CFR Part 110 guidance for supply-chain planning. Final legal classification rests with U.S. Customs and Border Protection (CBP) and your licensed customs broker.</p>
     </section>
   </main>
   ${footerHtml()}
@@ -1842,7 +1857,7 @@ const llmsTxt = `# SinoScout™ by Nexus China Biz (${VERSION} — Updated ${UPD
 - [Section 232 9903.82.09 vs 9903.05.90 Non-Stacking Guide](${SITE}/section-232-9903-82-09-vs-9903-05-90-exemption)
 - [Jan 5, 2027 CBP Foreign IOR & CTPAT DDP Risk Checker (CSMS #70652318)](${SITE}/cbp-foreign-ior-ctpat-2027-checker)
 - [Coffee Grinder 8509.40 vs 8210.00 (24.5% Arbitrage)](${SITE}/1688-coffee-grinder-hts-8509-vs-8210-tariff-arbitrage)
-- [Redacted Sample Pro Sourcing Dossier ($29 one-time)](${SITE}/sample-dossier)
+- [Redacted Sample Direct Factory Dossier ($49 Audit / $199 3-Factory Dossier)](${SITE}/sample-dossier)
 - [Full Tool Directory](${SITE}/directory)
 
 ## Category Calculators (Dec 2026 Active Rates — CN Origin)

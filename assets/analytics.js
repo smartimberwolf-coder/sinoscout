@@ -71,18 +71,30 @@
     }
   } catch (e) {}
 
-  // Track key funnel clicks (Creem checkout, sample dossier, open dataset downloads)
+  // Track key funnel clicks (Creem checkout, sample dossier, open dataset downloads, free lead form)
   try {
     document.addEventListener('click', function (ev) {
       var el = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
       if (!el) return;
       var href = (el.getAttribute('href') || '').toLowerCase();
-      if (href.indexOf('creem.io/payment') !== -1) {
+      if (href.indexOf('prod_1tyryqghwda6vrgztfxj8q') !== -1) {
+        clarityEvent('click_creem_49_audit');
+        clarityEvent('click_creem_checkout');
+      } else if (href.indexOf('prod_7hpzbgimjanrqlyliyyfh8') !== -1) {
+        clarityEvent('click_creem_199_sourcing');
+        clarityEvent('click_creem_checkout');
+      } else if (href.indexOf('creem.io/payment') !== -1 || href.indexOf('creem.io/product') !== -1) {
         clarityEvent('click_creem_checkout');
       } else if (href.indexOf('/sample-dossier') !== -1) {
         clarityEvent('click_sample_dossier');
       } else if (href.indexOf('/data/us-china-hts-2026.') !== -1) {
         clarityEvent('click_dataset_download');
+      }
+    }, { passive: true });
+    document.addEventListener('submit', function (ev) {
+      var form = ev.target;
+      if (form && form.id === 'freeFactoryCheckForm') {
+        clarityEvent('submit_free_1688_lead');
       }
     }, { passive: true });
   } catch (e) {}

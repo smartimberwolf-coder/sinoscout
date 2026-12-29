@@ -83,10 +83,10 @@ for f in all_htmls:
             bad_meta.append(f"{rel}: missing favicon.ico")
         if "https://www.nexuschinabiz.com/og-cover.png" not in raw:
             bad_meta.append(f"{rel}: missing og-cover.png")
-        if "smartimberwolf@gmail.com" not in raw:
-            bad_meta.append(f"{rel}: missing support email")
-        if not is_legal and "https://www.creem.io/payment/prod_5NMSi2soem8Hs8hz60ce25" not in raw:
-            bad_meta.append(f"{rel}: missing Creem direct link")
+        if "kevin@nexuschinabiz.com" not in raw:
+            bad_meta.append(f"{rel}: missing support email kevin@nexuschinabiz.com")
+        if not is_legal and ("https://www.creem.io/product/prod_1tyRYQGhwdA6VrgZtfXJ8Q" not in raw or "https://www.creem.io/product/prod_7hPzBGiMJaNrqLYlIYyfh8" not in raw):
+            bad_meta.append(f"{rel}: missing Creem $49/$199 product links")
 
     # 6. JSON-LD validation + FAQ visible parity
     body_m = re.search(r"<body[^>]*>(.*)</body>", raw, re.S)
