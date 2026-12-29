@@ -1,4 +1,4 @@
-# SinoScout™ by Nexus China Biz (V4.0 — Updated 2026-12-19)
+# SinoScout™ by Nexus China Biz (V4.0 — Updated 2026-12-29)
 
 > Free client-side 2026 US-China tariff stacking calculator (USITC HTS Rev 22, Section 301 Lists 1–4A, July 24, 2026 heading 9903.05.31 +12.5%, U.S. Note 52 exemptions 9903.05.86/9903.05.90, and Section 232 Annex I-B 9903.82.09 +25%) plus 1688 true factory authenticity verifier.
 

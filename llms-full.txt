@@ -1,6 +1,6 @@
 # SinoScout™ by Nexus China Biz — Complete 2026 US-China Tariff & 1688 Knowledge Base
 
-Last Verified: 2026-12-19 | FX Default: 1 USD = 6.71 CNY | License: MIT (dataset)
+Last Verified: 2026-12-29 | FX Default: 1 USD = 6.71 CNY | License: MIT (dataset)
 
 ## Legal Tariff Stacking Rules (December 2026)
 - Standard China-origin goods post-July 24, 2026 stack additively on entered customs value:

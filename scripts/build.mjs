@@ -20,8 +20,8 @@ const CREEM_CHECKOUT = 'https://www.creem.io/payment/prod_5NMSi2soem8Hs8hz60ce25
 const CREEM_STORE = 'https://creem.io/stores/sinoscout';
 const SUPPORT_EMAIL = 'smartimberwolf@gmail.com';
 const OG_IMAGE = `${SITE}/og-cover.png`;
-const UPDATED = '2026-12-19';
-const RSS_DATE = 'Sat, 19 Dec 2026 08:00:00 GMT';
+const UPDATED = '2026-12-29';
+const RSS_DATE = 'Tue, 29 Dec 2026 02:30:00 GMT';
 const VERSION = 'V4.0';
 
 const catData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
@@ -673,8 +673,8 @@ function buildStackingTablePage() {
   const catOpts = categories.map(c => `<option value="${escAttr(c)}">${esc(c)}</option>`).join('');
 
   return `${headHtml({
-    title: '60-SKU 2026 US-China Tariff Stacking Table (CSV/JSON)',
-    description: 'Searchable Dec 2026 US-China tariff table for 60 top Amazon/TikTok SKUs: MFN, Sec 301, 9903.05.31 (+12.5%), 9903.05.86/.90 exemptions & Sec 232. Free CSV.',
+    title: '2027 US-China Tariff Table: 60 SKUs + Free CSV/JSON',
+    description: 'Searchable 2027 US-China tariff stacking table for 60 Amazon/TikTok SKUs: MFN, Sec 301, 9903.05.31 (+12.5%), 9903.05.86/.90 exemptions & Sec 232 CSV.',
     canonical, ldGraph
   })}
 <body class="bg-slate-950 text-slate-200 font-sans min-h-screen flex flex-col">
@@ -805,12 +805,12 @@ function build9903Page() {
   ];
   const ldGraph = [
     ORG_SCHEMA,
-    { '@type': 'WebApplication', name: 'HTS 9903.05.31 China Tariff Calculator (2026)', url: canonical, applicationCategory: 'BusinessApplication', operatingSystem: 'All', dateModified: UPDATED, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+    { '@type': 'WebApplication', name: 'HTS 9903.05.31 China Tariff Calculator (2027)', url: canonical, applicationCategory: 'BusinessApplication', operatingSystem: 'All', dateModified: UPDATED, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   ];
   return `${headHtml({
-    title: 'HTS 9903.05.31 Calculator: 12.5% China Tariff & Exemptions',
-    description: 'Calculate exact Dec 2026 China duties under HTS 9903.05.31 (+12.5%, eff. July 24, 2026). Check 9903.05.86 & 9903.05.90 exemptions + CSMS 69326983 rules.',
+    title: 'HTS 9903.05.31 Calculator (2027): +12.5% & Exemptions',
+    description: 'Calculate exact 2027 China duties under HTS 9903.05.31 (+12.5%, eff. July 24, 2026). Check 9903.05.86 & 9903.05.90 exemptions + CSMS 69326983 rules.',
     canonical, ldGraph
   })}
 <body class="bg-slate-950 text-slate-200 font-sans min-h-screen flex flex-col">
@@ -818,7 +818,7 @@ function build9903Page() {
   <main class="max-w-5xl mx-auto px-4 py-8 space-y-7 flex-1 w-full">
     <section class="space-y-3">
       <div class="text-xs font-bold text-amber-400 uppercase tracking-wider">Effective July 24, 2026 · CSMS 69326983 · U.S. Note 52</div>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">HTS 9903.05.31 China Tariff Calculator &amp; Exemption Guide (2026)</h1>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">HTS 9903.05.31 China Tariff Calculator &amp; Exemption Guide (2027)</h1>
       <div class="bg-slate-900 border-l-4 border-amber-400 rounded-r-xl p-4 sm:p-5 text-sm text-slate-200 leading-relaxed">
         <strong>TL;DR:</strong> Since <strong>July 24, 2026</strong>, Chinese-origin goods entered into the United States owe an extra <strong>+12.5% ad valorem</strong> tariff under Chapter 99 heading <strong>9903.05.31</strong>, stacked additively on Column 1 MFN and 2018 Section 301 Lists (7.5% or 25%). Exempt exceptions: <strong>9903.05.86</strong> (Note 52(b) tech/network goods such as 8517.62.00) and <strong>9903.05.90</strong> (listed Section 232 metal goods).
       </div>
@@ -920,8 +920,8 @@ function buildCoffeeArbitragePage() {
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   ];
   return `${headHtml({
-    title: 'Coffee Grinder HS 8509.40 vs 8210.00: 24.5% Tariff Gap',
-    description: 'Electric coffee grinders (8509.40 = 16.7%) beat manual grinders (8210.00 = 41.2%) by 24.5% in Dec 2026 China duty. Run side-by-side 1688 margin math.',
+    title: 'Coffee Grinder HS 8509 vs 8210: 16.7% vs 41.2% (2027)',
+    description: 'Electric coffee grinders (8509.40 = 16.7%) beat manual grinders (8210.00 = 41.2%) by 24.5% in 2027 US China duty. Run side-by-side 1688 margin math.',
     canonical, ldGraph
   })}
 <body class="bg-slate-950 text-slate-200 font-sans min-h-screen flex flex-col">
@@ -1008,27 +1008,87 @@ function buildSec232Page() {
   ];
   const ldGraph = [
     ORG_SCHEMA,
-    { '@type': 'WebApplication', name: 'Section 232 (9903.82.09) vs 9903.05.90 Non-Stacking Guide', url: canonical, applicationCategory: 'BusinessApplication', operatingSystem: 'All', dateModified: UPDATED, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+    { '@type': 'WebApplication', name: '9903.05.90 Exemption & Section 232 (9903.82.09) Savings Calculator', url: canonical, applicationCategory: 'BusinessApplication', operatingSystem: 'All', dateModified: UPDATED, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
     { '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }
   ];
   return `${headHtml({
-    title: 'Sec 232 (9903.82.09) vs 9903.05.90 Non-Stacking Guide',
-    description: 'Stop overpaying 12.5%! Verified Dec 2026 guide: covered Sec 232 steel/aluminum derivatives (9903.82.09 +25%) are exempt from 9903.05.31 via 9903.05.90.',
+    title: '9903.05.90 Exemption: Sec 232 (9903.82.09) 27% Not 39.5%',
+    description: 'Stop overpaying 12.5%! Free 2027 9903.05.90 calculator: covered Sec 232 steel/aluminum derivatives (9903.82.09 +25%) are exempt from 9903.05.31 (+12.5%).',
     canonical, ldGraph
   })}
 <body class="bg-slate-950 text-slate-200 font-sans min-h-screen flex flex-col">
   ${headerHtml()}
   <main class="max-w-5xl mx-auto px-4 py-8 space-y-7 flex-1 w-full">
     <section class="space-y-3">
-      <div class="text-xs font-bold text-rose-400 uppercase tracking-wider">U.S. Note 52(f) Non-Stacking Rule · Verified Dec 2026</div>
-      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Section 232 (9903.82.09) vs. 9903.05.90 Exemption Guide</h1>
+      <div class="text-xs font-bold text-rose-400 uppercase tracking-wider">U.S. Note 52(f) Non-Stacking Rule · Verified for 2027</div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Section 232 (9903.82.09) vs. 9903.05.90 Exemption Calculator (2027)</h1>
       <div class="bg-slate-900 border-l-4 border-rose-400 rounded-r-xl p-4 sm:p-5 text-sm text-slate-200 leading-relaxed">
         <strong>Stop Overpaying 12.5%:</strong> Many outdated calculators naively add 25% Section 232 <em>plus</em> 12.5% 9903.05.31. Under <strong>U.S. Note 52(f) / heading 9903.05.90</strong>, covered steel, aluminum, and copper derivatives subject to <strong>9903.82.09 (+25% full value)</strong> are <strong>legally exempt</strong> from 9903.05.31 (+12.5%).
       </div>
     </section>
 
+    <section id="sec232-calc" class="bg-slate-900 border-2 border-teal-500/50 rounded-2xl p-5 sm:p-6 shadow-xl space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Interactive 9903.05.90 Savings Calculator · Zero Login</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-white mt-1">Calculate Your 12.5% Non-Stacking Duty Savings</h2>
+        </div>
+        <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">9903.05.90 Exempts +12.5%</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+        <div class="sm:col-span-2">
+          <label for="s232Preset" class="block font-semibold text-slate-300 mb-1">Select Covered Section 232 Metal Derivative SKU (or Custom)</label>
+          <select id="s232Preset" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold">
+            <option value="7323.93.00|2.0|0" selected>304 Steel Tumbler / Gooseneck Kettle · HTS 7323.93.00 (2.0% MFN, 0% 301)</option>
+            <option value="8302.50.00.00|0.0|0">CNC Aluminum Laptop Stand · HTS 8302.50.00.00 (0.0% MFN, 0% 301)</option>
+            <option value="7323.99.90.80|3.4|25">Magnetic Steel Spice Rack (4-Pk) · HTS 7323.99.90.80 (3.4% MFN, 25% List 3)</option>
+            <option value="9403.20.00|0.0|25">Aluminum Folding Camp Table · HTS 9403.20.00 (0.0% MFN, 25% List 3)</option>
+            <option value="custom|2.0|0">Custom Covered Sec 232 Article (Edit MFN &amp; Sec 301 Below)</option>
+          </select>
+        </div>
+        <div>
+          <label for="s232Val" class="block font-semibold text-slate-300 mb-1">Shipment Customs Value ($ USD)</label>
+          <input id="s232Val" type="number" value="10000" step="500" min="0" class="s232-in w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="s232Mfn" class="block font-semibold text-slate-300 mb-1">Base MFN (%)</label>
+            <input id="s232Mfn" type="number" value="2.0" step="0.1" min="0" class="s232-in s232-custom w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold" />
+          </div>
+          <div>
+            <label for="s232301" class="block font-semibold text-slate-300 mb-1">2018 Sec 301</label>
+            <select id="s232301" class="s232-in s232-custom w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold">
+              <option value="0" selected>0% (List 4B / Excl.)</option>
+              <option value="7.5">7.5% (List 4A)</option>
+              <option value="25">25% (Lists 1–3)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs">
+        <div class="bg-slate-950 border border-rose-500/40 rounded-xl p-3.5">
+          <div class="text-slate-400">Wrong Double-Stacked Duty</div>
+          <div id="s232WrongRate" class="text-2xl font-extrabold text-rose-300 mt-1">39.5%</div>
+          <div id="s232WrongDuty" class="text-xs text-slate-400 mt-1">$3,950 customs duty (if 9903.05.31 stacked)</div>
+        </div>
+        <div class="bg-slate-950 border border-teal-500/50 rounded-xl p-3.5">
+          <div class="text-slate-400">Correct 2027 Duty (w/ 9903.05.90)</div>
+          <div id="s232RightRate" class="text-2xl font-extrabold text-teal-300 mt-1">27.0%</div>
+          <div id="s232RightDuty" class="text-xs text-slate-400 mt-1">$2,700 duty (+ $47 est. MPF/HMF)</div>
+        </div>
+        <div class="bg-emerald-500/10 border border-emerald-500/40 rounded-xl p-3.5">
+          <div class="text-emerald-200 font-semibold">12.5% Overpayment Saved</div>
+          <div id="s232Saved" class="text-2xl font-extrabold text-emerald-400 mt-1">$1,250</div>
+          <div class="text-xs text-emerald-200 mt-1">Claim 9903.05.90 on CBP Form 7501</div>
+        </div>
+      </div>
+      <div id="s232BrokerLine" class="bg-slate-950 border border-slate-800 rounded-xl p-3 text-xs text-slate-300 font-mono">
+        Filing Stack: 7323.93.00 (2.0% MFN) + 9903.82.09 (+25.0% Sec 232) + 9903.05.90 (0% Exempt from 9903.05.31)
+      </div>
+    </section>
+
     <section class="bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-6 overflow-x-auto">
-      <h2 class="text-lg font-extrabold text-white mb-3">Verified 2026 Metal Derivative Duty Stacks</h2>
+      <h2 class="text-lg font-extrabold text-white mb-3">Verified 2027 Metal Derivative Duty Stacks</h2>
       <table class="w-full text-xs text-left border-collapse">
         <thead>
           <tr class="text-slate-400 border-b border-slate-800">
@@ -1056,6 +1116,48 @@ function buildSec232Page() {
     ${relatedLinksHtml(['cbp-foreign-ior-ctpat-2027-checker', '1688-stainless-steel-tumbler-hts-7323-sourcing', '1688-gardening-tools-planter-pots-hts-8201-sourcing-guide', 'hts-9903-05-31-china-tariff-calculator', '2026-us-china-tariff-stacking-table', 'china-section-301-tariff-hts-calculator'])}
   </main>
   ${footerHtml()}
+  <script>
+    (function () {
+      var presetEl = document.getElementById('s232Preset');
+      var valEl = document.getElementById('s232Val');
+      var mfnEl = document.getElementById('s232Mfn');
+      var s301El = document.getElementById('s232301');
+      function updateCalc() {
+        var val = Math.max(0, parseFloat(valEl.value) || 0);
+        var mfn = Math.max(0, parseFloat(mfnEl.value) || 0);
+        var s301 = Math.max(0, parseFloat(s301El.value) || 0);
+        var rightRate = mfn + s301 + 25.0;
+        var wrongRate = rightRate + 12.5;
+        var rightDuty = val * (rightRate / 100);
+        var wrongDuty = val * (wrongRate / 100);
+        var saved = val * 0.125;
+        var fees = val * 0.004714;
+        var hts = (presetEl.value || '').split('|')[0];
+        var htsLabel = hts === 'custom' ? 'Covered HTS' : hts;
+        var s301Label = s301 > 0 ? ' + ' + s301.toFixed(1) + '% Sec 301' : '';
+        document.getElementById('s232WrongRate').textContent = wrongRate.toFixed(1) + '%';
+        document.getElementById('s232WrongDuty').textContent = '$' + Math.round(wrongDuty).toLocaleString() + ' customs duty (if 9903.05.31 stacked)';
+        document.getElementById('s232RightRate').textContent = rightRate.toFixed(1) + '%';
+        document.getElementById('s232RightDuty').textContent = '$' + Math.round(rightDuty).toLocaleString() + ' duty (+ $' + Math.round(fees).toLocaleString() + ' est. MPF/HMF)';
+        document.getElementById('s232Saved').textContent = '$' + Math.round(saved).toLocaleString();
+        document.getElementById('s232BrokerLine').textContent = 'Filing Stack: ' + htsLabel + ' (' + mfn.toFixed(1) + '% MFN' + s301Label + ') + 9903.82.09 (+25.0% Sec 232) + 9903.05.90 (0% Exempt from 9903.05.31)';
+      }
+      presetEl.addEventListener('change', function () {
+        var parts = presetEl.value.split('|');
+        if (parts[0] !== 'custom') {
+          mfnEl.value = parts[1];
+          s301El.value = parts[2];
+        }
+        updateCalc();
+      });
+      document.querySelectorAll('.s232-custom').forEach(function (el) {
+        el.addEventListener('input', function () { presetEl.value = 'custom|2.0|0'; updateCalc(); });
+        el.addEventListener('change', function () { presetEl.value = 'custom|2.0|0'; updateCalc(); });
+      });
+      valEl.addEventListener('input', updateCalc);
+      updateCalc();
+    })();
+  </script>
 </body>
 </html>`;
 }
