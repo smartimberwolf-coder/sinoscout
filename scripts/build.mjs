@@ -20,10 +20,10 @@ const CREEM_AUDIT_49 = 'https://www.creem.io/product/prod_1tyRYQGhwdA6VrgZtfXJ8Q
 const CREEM_SOURCING_199 = 'https://www.creem.io/product/prod_7hPzBGiMJaNrqLYlIYyfh8';
 const CREEM_STORE = 'https://creem.io/stores/sinoscout';
 const SUPPORT_EMAIL = 'kevin@nexuschinabiz.com';
-const FOUNDER_LINKEDIN = 'https://www.linkedin.com/pulse/january-5-2027-cbp-foreign-importer-record-ctpat-rule-kevin-zhang-gooec';
+const FOUNDER_LINKEDIN = 'https://www.linkedin.com/in/kevin-zhang-nexuschinabiz/';
 const OG_IMAGE = `${SITE}/og-cover.png`;
 const UPDATED = '2026-12-29';
-const RSS_DATE = 'Tue, 29 Dec 2026 05:30:00 GMT';
+const RSS_DATE = 'Tue, 29 Dec 2026 06:40:00 GMT';
 const VERSION = 'V4.0';
 
 const catData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
@@ -44,9 +44,11 @@ const ORG_SCHEMA = {
   founder: {
     '@type': 'Person',
     name: 'Kevin Zhang',
+    jobTitle: 'Founder & Lead Industrial Due Diligence Auditor',
     url: FOUNDER_LINKEDIN
   },
   sameAs: [
+    FOUNDER_LINKEDIN,
     'https://github.com/smartimberwolf-coder',
     'https://github.com/smartimberwolf-coder/sinoscout',
     'https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset',
@@ -1874,6 +1876,7 @@ ${pages.map(p => `- [${p.productName} (HTS ${p.hts} · ${p.activeTotalPct}% · E
 
 ## Contact & Entity Identity
 - Brand: SinoScout™ by Nexus China Biz (NOT affiliated with sinoscout.com)
+- Founder: Kevin Zhang (Shanghai, China · 19+ years China industrial due diligence) — ${FOUNDER_LINKEDIN}
 - Official Domain: ${SITE}/
 - GitHub: https://github.com/smartimberwolf-coder/sinoscout
 - Open Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset

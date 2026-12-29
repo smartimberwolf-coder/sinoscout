@@ -58,6 +58,7 @@
 
 ## Contact & Entity Identity
 - Brand: SinoScout™ by Nexus China Biz (NOT affiliated with sinoscout.com)
+- Founder: Kevin Zhang (Shanghai, China · 19+ years China industrial due diligence) — https://www.linkedin.com/in/kevin-zhang-nexuschinabiz/
 - Official Domain: https://www.nexuschinabiz.com/
 - GitHub: https://github.com/smartimberwolf-coder/sinoscout
 - Open Dataset Repo: https://github.com/smartimberwolf-coder/us-china-2026-hts-tariff-dataset
