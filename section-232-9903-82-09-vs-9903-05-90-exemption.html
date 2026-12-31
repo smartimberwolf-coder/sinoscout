@@ -157,11 +157,11 @@
         <div class="sm:col-span-2">
           <label for="s232Preset" class="block font-semibold text-slate-300 mb-1">Select Covered Section 232 Metal Derivative SKU (or Custom)</label>
           <select id="s232Preset" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold">
-            <option value="7323.93.00|2.0|0" selected>304 Steel Tumbler / Gooseneck Kettle · HTS 7323.93.00 (2.0% MFN, 0% 301)</option>
-            <option value="8302.50.00.00|0.0|0">CNC Aluminum Laptop Stand · HTS 8302.50.00.00 (0.0% MFN, 0% 301)</option>
-            <option value="7323.99.90.80|3.4|25">Magnetic Steel Spice Rack (4-Pk) · HTS 7323.99.90.80 (3.4% MFN, 25% List 3)</option>
-            <option value="9403.20.00|0.0|25">Aluminum Folding Camp Table · HTS 9403.20.00 (0.0% MFN, 25% List 3)</option>
-            <option value="custom|2.0|0">Custom Covered Sec 232 Article (Edit MFN &amp; Sec 301 Below)</option>
+            <option value="7323.93.00|2.0|0|25|9903.82.09" selected>304 Steel Tumbler / Gooseneck Kettle · HTS 7323.93.00 (2.0% MFN, 0% 301, +25% 232)</option>
+            <option value="8302.50.00.00|0.0|25|25|9903.82.09">CNC Aluminum Laptop Stand · HTS 8302.50.00.00 (0.0% MFN, 25% List 3, +25% 232)</option>
+            <option value="7323.99.90.80|3.4|25|25|9903.82.09">Magnetic Steel Spice Rack (4-Pk) · HTS 7323.99.90.80 (3.4% MFN, 25% List 3, +25% 232)</option>
+            <option value="9403.20.00|0.0|25|15|9903.82.10">Aluminum Folding Camp Table · HTS 9403.20.00 (0.0% MFN, 25% List 3, +15% 9903.82.10)</option>
+            <option value="custom|2.0|0|25|9903.82.09">Custom Covered Sec 232 Article (Edit MFN &amp; Sec 301 Below)</option>
           </select>
         </div>
         <div>
@@ -214,19 +214,20 @@
             <th class="py-2 px-2">HTS Code</th>
             <th class="py-2 px-2">MFN</th>
             <th class="py-2 px-2">Sec 301 List</th>
-            <th class="py-2 px-2">Sec 232 (9903.82.09)</th>
+            <th class="py-2 px-2">Sec 232 (Note 16)</th>
             <th class="py-2 px-2">9903.05.31</th>
             <th class="py-2 pl-2 text-right">Correct Total</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CNC Aluminum Laptop Stand</td><td class="py-2.5 px-2 font-mono text-teal-300">8302.50.00.00</td><td class="py-2.5 px-2">0.0%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0%</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">25.0%</td></tr>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">304 Steel Tumbler / Gooseneck Kettle</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.93.00</td><td class="py-2.5 px-2">2.0%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0%</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">27.0%</td></tr>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Magnetic Steel Spice Rack (4-Pk)</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.99.90.80</td><td class="py-2.5 px-2">3.4%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0%</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-rose-300">53.4%</td></tr>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Vacuum Insulated Flask (Compare)</td><td class="py-2.5 px-2 font-mono text-teal-300">9617.00.10</td><td class="py-2.5 px-2">7.2%</td><td class="py-2.5 px-2">7.5% (4A)</td><td class="py-2.5 px-2 text-slate-400">0.0%</td><td class="py-2.5 px-2 text-amber-300">+12.5%</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">27.2%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">304 Steel Tumbler / Gooseneck Kettle</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.93.00</td><td class="py-2.5 px-2">2.0%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0% (.09)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">27.0%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CNC Aluminum Laptop Stand</td><td class="py-2.5 px-2 font-mono text-teal-300">8302.50.00.00</td><td class="py-2.5 px-2">0.0%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0% (.09)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">50.0%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Aluminum Folding Camp Table</td><td class="py-2.5 px-2 font-mono text-teal-300">9403.20.00</td><td class="py-2.5 px-2">0.0%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+15.0% (.10)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">40.0%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Magnetic Steel Spice Rack (4-Pk)</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.99.90.80</td><td class="py-2.5 px-2">3.4%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0% (.09)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-rose-300">53.4%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Vacuum Insulated Flask (Compare)</td><td class="py-2.5 px-2 font-mono text-teal-300">9617.00.10</td><td class="py-2.5 px-2">7.2%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-slate-400">0.0%</td><td class="py-2.5 px-2 text-amber-300">+12.5%</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">19.7%</td></tr>
         </tbody>
       </table>
-      <p class="text-[11px] text-slate-400 mt-3">Source: USITC HTS Rev 22, White House Annex I-B (June 2026), and U.S. Note 52(f). Verify whether a metal-containing product is explicitly listed on Annex I-B before claiming 9903.05.90.</p>
+      <p class="text-[11px] text-slate-400 mt-3">Source: USITC HTS Rev 24, Chapter 99 U.S. Note 16 (9903.82.09 / 9903.82.10), and U.S. Note 52(f). Verify whether a metal-containing product is explicitly listed under Note 16 before claiming 9903.05.90.</p>
     </section>
 
     <section id="human-sourcing" class="bg-gradient-to-br from-slate-900 to-slate-900/70 border border-teal-500/40 rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
@@ -267,7 +268,7 @@
     <a href="/1688-gardening-tools-planter-pots-hts-8201-sourcing-guide" class="block rounded-xl border border-slate-800 bg-slate-900/70 hover:border-teal-500/50 p-3.5 transition">
       <div class="text-[10px] font-bold text-teal-400 uppercase tracking-wide">HTS 8201.50.00</div>
       <div class="text-xs font-bold text-white mt-1 leading-snug">SK5 Pruning Shears &amp; Garden Hand Tools</div>
-      <div class="text-[11px] text-slate-400 mt-1">Dec 2026 Duty: 39.3%</div>
+      <div class="text-[11px] text-slate-400 mt-1">Dec 2026 Duty: 40.3%</div>
     </a>
     <a href="/hts-9903-05-31-china-tariff-calculator" class="block rounded-xl border border-slate-800 bg-slate-900/70 hover:border-teal-500/50 p-3.5 transition">
       <div class="text-[10px] font-bold text-teal-400 uppercase tracking-wide">Legal Guide</div>
@@ -310,13 +311,16 @@
         var val = Math.max(0, parseFloat(valEl.value) || 0);
         var mfn = Math.max(0, parseFloat(mfnEl.value) || 0);
         var s301 = Math.max(0, parseFloat(s301El.value) || 0);
-        var rightRate = mfn + s301 + 25.0;
+        var parts = (presetEl.value || 'custom|2.0|0|25|9903.82.09').split('|');
+        var sec232 = parseFloat(parts[3]) || 25.0;
+        var sec232Code = parts[4] || '9903.82.09';
+        var rightRate = mfn + s301 + sec232;
         var wrongRate = rightRate + 12.5;
         var rightDuty = val * (rightRate / 100);
         var wrongDuty = val * (wrongRate / 100);
         var saved = val * 0.125;
         var fees = val * 0.004714;
-        var hts = (presetEl.value || '').split('|')[0];
+        var hts = parts[0];
         var htsLabel = hts === 'custom' ? 'Covered HTS' : hts;
         var s301Label = s301 > 0 ? ' + ' + s301.toFixed(1) + '% Sec 301' : '';
         document.getElementById('s232WrongRate').textContent = wrongRate.toFixed(1) + '%';
@@ -324,7 +328,7 @@
         document.getElementById('s232RightRate').textContent = rightRate.toFixed(1) + '%';
         document.getElementById('s232RightDuty').textContent = '$' + Math.round(rightDuty).toLocaleString() + ' duty (+ $' + Math.round(fees).toLocaleString() + ' est. MPF/HMF)';
         document.getElementById('s232Saved').textContent = '$' + Math.round(saved).toLocaleString();
-        document.getElementById('s232BrokerLine').textContent = 'Filing Stack: ' + htsLabel + ' (' + mfn.toFixed(1) + '% MFN' + s301Label + ') + 9903.82.09 (+25.0% Sec 232) + 9903.05.90 (0% Exempt from 9903.05.31)';
+        document.getElementById('s232BrokerLine').textContent = 'Filing Stack: ' + htsLabel + ' (' + mfn.toFixed(1) + '% MFN' + s301Label + ') + ' + sec232Code + ' (+' + sec232.toFixed(1) + '% Sec 232) + 9903.05.90 (0% Exempt from 9903.05.31)';
       }
       presetEl.addEventListener('change', function () {
         var parts = presetEl.value.split('|');
@@ -335,8 +339,8 @@
         updateCalc();
       });
       document.querySelectorAll('.s232-custom').forEach(function (el) {
-        el.addEventListener('input', function () { presetEl.value = 'custom|2.0|0'; updateCalc(); });
-        el.addEventListener('change', function () { presetEl.value = 'custom|2.0|0'; updateCalc(); });
+        el.addEventListener('input', function () { presetEl.value = 'custom|2.0|0|25|9903.82.09'; updateCalc(); });
+        el.addEventListener('change', function () { presetEl.value = 'custom|2.0|0|25|9903.82.09'; updateCalc(); });
       });
       valEl.addEventListener('input', updateCalc);
       updateCalc();

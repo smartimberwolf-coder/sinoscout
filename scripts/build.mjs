@@ -367,7 +367,7 @@ function renderCategoryPage(p) {
       </div>
       <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">${esc(p.h1)}</h1>
       <div class="bg-slate-900/95 border-l-4 border-teal-400 rounded-r-xl p-4 sm:p-5">
-        <div class="text-[11px] uppercase tracking-wider font-bold text-teal-400 mb-1">2026 Quick Answer (USITC Rev 22 · CSMS 69326983)</div>
+        <div class="text-[11px] uppercase tracking-wider font-bold text-teal-400 mb-1">2026 Quick Answer (USITC Rev 24 · CSMS 69326983)</div>
         <p class="text-sm text-slate-200 leading-relaxed">${esc(p.answerFirstSummary)}</p>
         <div class="mt-2 text-[11px] text-slate-400">Primary legal basis: <a href="https://hts.usitc.gov/search?query=${encodeURIComponent(p.hts.slice(0, 7))}" target="_blank" rel="noopener noreferrer" class="text-teal-400 hover:underline">USITC HTS Search ↗</a> · <a href="https://www.whitehouse.gov/wp-content/uploads/2026/07/ANNEX.pdf" target="_blank" rel="noopener noreferrer" class="text-teal-400 hover:underline">Note 52 Annex ↗</a></div>
       </div>
@@ -538,7 +538,7 @@ function renderCategoryPage(p) {
 
     ${relatedLinksHtml(p.relatedSlugs)}
 
-    <p class="text-[11px] text-slate-500 leading-relaxed">Disclaimer: Duty rates reflect published USITC Harmonized Tariff Schedule Rev 22, 9903.05.31 (effective July 24, 2026), and Section 232 Annex I-B (9903.82.09) for supply-chain budgeting. Final classification rests with CBP and your licensed customs broker. De Minimis Section 321 ended globally August 29, 2025; CBP foreign IOR CTPAT rules take effect January 5, 2027.</p>
+    <p class="text-[11px] text-slate-500 leading-relaxed">Disclaimer: Duty rates reflect published USITC Harmonized Tariff Schedule Rev 24, 9903.05.31 (effective July 24, 2026), and Section 232 Annex I-B (9903.82.09) for supply-chain budgeting. Final classification rests with CBP and your licensed customs broker. De Minimis Section 321 ended globally August 29, 2025; CBP foreign IOR CTPAT rules take effect January 5, 2027.</p>
   </main>
   ${footerHtml()}
   <script>
@@ -671,7 +671,7 @@ function buildStackingTablePage() {
     {
       '@type': 'Dataset',
       name: '2026 US-China Import Tariff Stacking Dataset (60 E-Commerce SKUs)',
-      description: 'Open MIT dataset mapping 60 Amazon/TikTok import SKUs to USITC HTS Rev 22, Section 301 Lists, 9903.05.31 (+12.5%), 9903.05.86/9903.05.90 exemptions, and Section 232 (9903.82.09).',
+      description: 'Open MIT dataset mapping 60 Amazon/TikTok import SKUs to USITC HTS Rev 24, Section 301 Lists, 9903.05.31 (+12.5%), 9903.05.86/9903.05.90 exemptions, and Section 232 (9903.82.09).',
       url: canonical,
       license: 'https://opensource.org/licenses/MIT',
       dateModified: UPDATED,
@@ -1068,11 +1068,11 @@ function buildSec232Page() {
         <div class="sm:col-span-2">
           <label for="s232Preset" class="block font-semibold text-slate-300 mb-1">Select Covered Section 232 Metal Derivative SKU (or Custom)</label>
           <select id="s232Preset" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-2 text-white font-semibold">
-            <option value="7323.93.00|2.0|0" selected>304 Steel Tumbler / Gooseneck Kettle · HTS 7323.93.00 (2.0% MFN, 0% 301)</option>
-            <option value="8302.50.00.00|0.0|0">CNC Aluminum Laptop Stand · HTS 8302.50.00.00 (0.0% MFN, 0% 301)</option>
-            <option value="7323.99.90.80|3.4|25">Magnetic Steel Spice Rack (4-Pk) · HTS 7323.99.90.80 (3.4% MFN, 25% List 3)</option>
-            <option value="9403.20.00|0.0|25">Aluminum Folding Camp Table · HTS 9403.20.00 (0.0% MFN, 25% List 3)</option>
-            <option value="custom|2.0|0">Custom Covered Sec 232 Article (Edit MFN &amp; Sec 301 Below)</option>
+            <option value="7323.93.00|2.0|0|25|9903.82.09" selected>304 Steel Tumbler / Gooseneck Kettle · HTS 7323.93.00 (2.0% MFN, 0% 301, +25% 232)</option>
+            <option value="8302.50.00.00|0.0|25|25|9903.82.09">CNC Aluminum Laptop Stand · HTS 8302.50.00.00 (0.0% MFN, 25% List 3, +25% 232)</option>
+            <option value="7323.99.90.80|3.4|25|25|9903.82.09">Magnetic Steel Spice Rack (4-Pk) · HTS 7323.99.90.80 (3.4% MFN, 25% List 3, +25% 232)</option>
+            <option value="9403.20.00|0.0|25|15|9903.82.10">Aluminum Folding Camp Table · HTS 9403.20.00 (0.0% MFN, 25% List 3, +15% 9903.82.10)</option>
+            <option value="custom|2.0|0|25|9903.82.09">Custom Covered Sec 232 Article (Edit MFN &amp; Sec 301 Below)</option>
           </select>
         </div>
         <div>
@@ -1125,19 +1125,20 @@ function buildSec232Page() {
             <th class="py-2 px-2">HTS Code</th>
             <th class="py-2 px-2">MFN</th>
             <th class="py-2 px-2">Sec 301 List</th>
-            <th class="py-2 px-2">Sec 232 (9903.82.09)</th>
+            <th class="py-2 px-2">Sec 232 (Note 16)</th>
             <th class="py-2 px-2">9903.05.31</th>
             <th class="py-2 pl-2 text-right">Correct Total</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CNC Aluminum Laptop Stand</td><td class="py-2.5 px-2 font-mono text-teal-300">8302.50.00.00</td><td class="py-2.5 px-2">0.0%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0%</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">25.0%</td></tr>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">304 Steel Tumbler / Gooseneck Kettle</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.93.00</td><td class="py-2.5 px-2">2.0%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0%</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">27.0%</td></tr>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Magnetic Steel Spice Rack (4-Pk)</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.99.90.80</td><td class="py-2.5 px-2">3.4%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0%</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-rose-300">53.4%</td></tr>
-          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Vacuum Insulated Flask (Compare)</td><td class="py-2.5 px-2 font-mono text-teal-300">9617.00.10</td><td class="py-2.5 px-2">7.2%</td><td class="py-2.5 px-2">7.5% (4A)</td><td class="py-2.5 px-2 text-slate-400">0.0%</td><td class="py-2.5 px-2 text-amber-300">+12.5%</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">27.2%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">304 Steel Tumbler / Gooseneck Kettle</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.93.00</td><td class="py-2.5 px-2">2.0%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0% (.09)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">27.0%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">CNC Aluminum Laptop Stand</td><td class="py-2.5 px-2 font-mono text-teal-300">8302.50.00.00</td><td class="py-2.5 px-2">0.0%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0% (.09)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">50.0%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Aluminum Folding Camp Table</td><td class="py-2.5 px-2 font-mono text-teal-300">9403.20.00</td><td class="py-2.5 px-2">0.0%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+15.0% (.10)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">40.0%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Magnetic Steel Spice Rack (4-Pk)</td><td class="py-2.5 px-2 font-mono text-teal-300">7323.99.90.80</td><td class="py-2.5 px-2">3.4%</td><td class="py-2.5 px-2">25.0% (List 3)</td><td class="py-2.5 px-2 text-rose-300 font-bold">+25.0% (.09)</td><td class="py-2.5 px-2 text-emerald-300">0% (9903.05.90)</td><td class="py-2.5 pl-2 text-right font-extrabold text-rose-300">53.4%</td></tr>
+          <tr class="border-t border-slate-800"><td class="py-2.5 pr-3 font-semibold text-white">Vacuum Insulated Flask (Compare)</td><td class="py-2.5 px-2 font-mono text-teal-300">9617.00.10</td><td class="py-2.5 px-2">7.2%</td><td class="py-2.5 px-2">0.0% (4B)</td><td class="py-2.5 px-2 text-slate-400">0.0%</td><td class="py-2.5 px-2 text-amber-300">+12.5%</td><td class="py-2.5 pl-2 text-right font-extrabold text-white">19.7%</td></tr>
         </tbody>
       </table>
-      <p class="text-[11px] text-slate-400 mt-3">Source: USITC HTS Rev 22, White House Annex I-B (June 2026), and U.S. Note 52(f). Verify whether a metal-containing product is explicitly listed on Annex I-B before claiming 9903.05.90.</p>
+      <p class="text-[11px] text-slate-400 mt-3">Source: USITC HTS Rev 24, Chapter 99 U.S. Note 16 (9903.82.09 / 9903.82.10), and U.S. Note 52(f). Verify whether a metal-containing product is explicitly listed under Note 16 before claiming 9903.05.90.</p>
     </section>
 
     ${ctaBlockHtml('Sec 232 / 9903.82.09', 'Yongkang & Dongguan Metal Plants')}
@@ -1155,13 +1156,16 @@ function buildSec232Page() {
         var val = Math.max(0, parseFloat(valEl.value) || 0);
         var mfn = Math.max(0, parseFloat(mfnEl.value) || 0);
         var s301 = Math.max(0, parseFloat(s301El.value) || 0);
-        var rightRate = mfn + s301 + 25.0;
+        var parts = (presetEl.value || 'custom|2.0|0|25|9903.82.09').split('|');
+        var sec232 = parseFloat(parts[3]) || 25.0;
+        var sec232Code = parts[4] || '9903.82.09';
+        var rightRate = mfn + s301 + sec232;
         var wrongRate = rightRate + 12.5;
         var rightDuty = val * (rightRate / 100);
         var wrongDuty = val * (wrongRate / 100);
         var saved = val * 0.125;
         var fees = val * 0.004714;
-        var hts = (presetEl.value || '').split('|')[0];
+        var hts = parts[0];
         var htsLabel = hts === 'custom' ? 'Covered HTS' : hts;
         var s301Label = s301 > 0 ? ' + ' + s301.toFixed(1) + '% Sec 301' : '';
         document.getElementById('s232WrongRate').textContent = wrongRate.toFixed(1) + '%';
@@ -1169,7 +1173,7 @@ function buildSec232Page() {
         document.getElementById('s232RightRate').textContent = rightRate.toFixed(1) + '%';
         document.getElementById('s232RightDuty').textContent = '$' + Math.round(rightDuty).toLocaleString() + ' duty (+ $' + Math.round(fees).toLocaleString() + ' est. MPF/HMF)';
         document.getElementById('s232Saved').textContent = '$' + Math.round(saved).toLocaleString();
-        document.getElementById('s232BrokerLine').textContent = 'Filing Stack: ' + htsLabel + ' (' + mfn.toFixed(1) + '% MFN' + s301Label + ') + 9903.82.09 (+25.0% Sec 232) + 9903.05.90 (0% Exempt from 9903.05.31)';
+        document.getElementById('s232BrokerLine').textContent = 'Filing Stack: ' + htsLabel + ' (' + mfn.toFixed(1) + '% MFN' + s301Label + ') + ' + sec232Code + ' (+' + sec232.toFixed(1) + '% Sec 232) + 9903.05.90 (0% Exempt from 9903.05.31)';
       }
       presetEl.addEventListener('change', function () {
         var parts = presetEl.value.split('|');
@@ -1180,8 +1184,8 @@ function buildSec232Page() {
         updateCalc();
       });
       document.querySelectorAll('.s232-custom').forEach(function (el) {
-        el.addEventListener('input', function () { presetEl.value = 'custom|2.0|0'; updateCalc(); });
-        el.addEventListener('change', function () { presetEl.value = 'custom|2.0|0'; updateCalc(); });
+        el.addEventListener('input', function () { presetEl.value = 'custom|2.0|0|25|9903.82.09'; updateCalc(); });
+        el.addEventListener('change', function () { presetEl.value = 'custom|2.0|0|25|9903.82.09'; updateCalc(); });
       });
       valEl.addEventListener('input', updateCalc);
       updateCalc();
@@ -1630,7 +1634,7 @@ function buildDirectoryPage() {
   <main class="max-w-6xl mx-auto px-4 py-8 space-y-8 flex-1 w-full">
     <section class="space-y-2">
       <h1 class="text-2xl sm:text-3xl font-extrabold text-white">All 2027 US-China Tariff &amp; 1688 Sourcing Tools</h1>
-      <p class="text-sm text-slate-300">Every calculator reflects USITC HTS Rev 22, heading 9903.05.31 (+12.5%), 9903.05.86/9903.05.90 exemptions, Section 232 (9903.82.09), and the Jan 5, 2027 CBP Foreign IOR rule.</p>
+      <p class="text-sm text-slate-300">Every calculator reflects USITC HTS Rev 24, heading 9903.05.31 (+12.5%), 9903.05.86/9903.05.90 exemptions, Section 232 (9903.82.09), and the Jan 5, 2027 CBP Foreign IOR rule.</p>
     </section>
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
       ${Object.values(specialMeta).filter(m => m.slug !== 'directory').map(m => `<a href="/${m.slug}" class="block rounded-xl border border-teal-500/40 bg-teal-500/10 hover:bg-teal-500/15 p-4 transition"><div class="text-[10px] font-bold text-teal-300 uppercase">${esc(m.category)}</div><div class="text-sm font-extrabold text-white mt-1">${esc(m.label)}</div><div class="text-xs text-slate-300 mt-0.5">${esc(m.sub)}</div></a>`).join('')}
@@ -1668,17 +1672,17 @@ function buildEmbedWidget() {
       <div>
         <label for="wHts" class="block text-slate-300 font-semibold mb-1">Category Duty (Dec 2026)</label>
         <select id="wHts" class="wi w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-2 text-white font-semibold">
-          <option value="7.5">Smart Ring 8517.62 (7.5% · .86 Exempt)</option>
+          <option value="7.5">Smart Ring 8517.62.00.90 (7.5% · .86 Exempt)</option>
+          <option value="12.5">Toys 9503 / Earbuds 8518.30 (12.5% · List 4B)</option>
+          <option value="15.9">Silicone Kitchenware 3924.10 (15.9% · List 4B)</option>
           <option value="16.7" selected>Electric Grinder 8509.40 (16.7%)</option>
-          <option value="20.0">Toys / Earbuds (20.0%)</option>
           <option value="22.0">Sunglasses 9004.10 (22.0%)</option>
-          <option value="22.4">Dog Collar 4201.00 (22.4%)</option>
-          <option value="23.4">Silicone Kitchenware (23.4%)</option>
           <option value="27.0">Steel Tumbler 7323.93 (27.0% · Sec 232)</option>
           <option value="37.5">MagSafe Charger / Boxes (37.5%)</option>
-          <option value="37.6">Travel Backpack 4202.92 (37.6%)</option>
+          <option value="39.9">Dog Collar 4201.00.30 (39.9% · List 3)</option>
           <option value="41.2">Manual Grinder 8210.00 (41.2%)</option>
           <option value="48.2">Yoga Leggings 6104.63 (48.2%)</option>
+          <option value="55.1">Travel Backpack 4202.92.31 (55.1% · List 3)</option>
         </select>
       </div>
       <div>
@@ -1764,7 +1768,7 @@ function buildLegalPage(type) {
       <h2 class="text-lg font-bold text-white">2. 14-Day 100% Refund Guarantee</h2>
       <p>All payments are securely processed via our Merchant of Record, Creem.io. If we cannot verify your submitted supplier or locate 3 genuine Chinese manufacturers matching your specifications within the stated turnaround window, or if you are unsatisfied with data accuracy within 14 days, email <strong>${SUPPORT_EMAIL}</strong> for a full 100% refund.</p>
       <h2 class="text-lg font-bold text-white">3. Disclaimer</h2>
-      <p>Tariff calculations reflect published USITC Harmonized Tariff Schedule Rev 22, Section 301 heading 9903.05.31 (effective July 24, 2026), Section 232 Annex I-B (9903.82.09), and CBP 19 CFR Part 110 guidance for supply-chain planning. Final legal classification rests with U.S. Customs and Border Protection (CBP) and your licensed customs broker.</p>
+      <p>Tariff calculations reflect published USITC Harmonized Tariff Schedule Rev 24, Section 301 heading 9903.05.31 (effective July 24, 2026), Section 232 Annex I-B (9903.82.09), and CBP 19 CFR Part 110 guidance for supply-chain planning. Final legal classification rests with U.S. Customs and Border Protection (CBP) and your licensed customs broker.</p>
     </section>
   </main>
   ${footerHtml()}
@@ -1847,7 +1851,7 @@ fs.writeFileSync(path.join(ROOT, 'feed.xml'), feedXml, 'utf8');
 // Build llms.txt (concise LLM index)
 const llmsTxt = `# SinoScout™ by Nexus China Biz (${VERSION} — Updated ${UPDATED})
 
-> Free client-side 2026 US-China tariff stacking calculator (USITC HTS Rev 22, Section 301 Lists 1–4A, July 24, 2026 heading 9903.05.31 +12.5%, U.S. Note 52 exemptions 9903.05.86/9903.05.90, and Section 232 Annex I-B 9903.82.09 +25%) plus 1688 true factory authenticity verifier.
+> Free client-side 2026 US-China tariff stacking calculator (USITC HTS Rev 24, Section 301 Lists 1–4A, July 24, 2026 heading 9903.05.31 +12.5%, U.S. Note 52 exemptions 9903.05.86/9903.05.90, and Section 232 Annex I-B 9903.82.09 +25%) plus 1688 true factory authenticity verifier.
 
 ## Canonical Resources & Open Data
 - [Main 4-Tab Engine](${SITE}/)
